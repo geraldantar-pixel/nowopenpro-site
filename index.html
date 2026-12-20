@@ -58,6 +58,16 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .note{font:12px 'JetBrains Mono',monospace;color:var(--dim)}
 /* bands */
 .band{background:var(--deep);border-block:1px solid #1A2638}
+.cmp{max-width:760px;margin-top:28px;background:var(--cream);color:#0F1B2D;border-radius:18px;overflow:hidden}
+.cmp .r{display:grid;grid-template-columns:1.2fr 1fr 1fr;border-top:1px solid #E3DED3;align-items:center}
+.cmp .r:first-child{border-top:0}
+.cmp .h{background:#E9E4D8;font:700 14px/1.25 Sora,sans-serif}.cmp .h>div{padding:14px 12px}
+.cmp .l{padding:13px 12px;font-size:14px;font-weight:600;line-height:1.3}
+.cmp .v{padding:13px 12px;font:600 15px/1.2 "JetBrains Mono",monospace}
+.cmp .v small{display:block;font:400 12px Inter,sans-serif;color:#5D6675}
+.cmp .cbad{color:#D12F44}.cmp .cok{color:#1E7A46}.cmp .you{background:#FFF1F2}
+@media(max-width:520px){.cmp .l,.cmp .v,.cmp .h>div{padding:11px 8px;font-size:13px}}
+
 .cream{background:var(--cream);color:#0F1B2D}
 .cream .lead,.cream .muted{color:#3E4A5E}
 .cream a{color:#0F1B2D}
@@ -373,6 +383,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       </div>
     </div>
   </div>
+</div>
+</section>
+
+<section id="compare">
+<div class="wrap">
+  <h2><span class="en">How do you compare to the shop down the street?</span><span class="es">¿Cómo te ves junto al negocio de la otra cuadra?</span></h2>
+  <p class="lead" style="margin-top:12px"><span class="en">Customers compare listings side by side before they call. We show you yours next to a nearby business in your trade, using public Google Maps data.</span><span class="es">El cliente compara fichas antes de llamar. Te mostramos la tuya junto a la de un negocio cercano de tu mismo rubro, con datos públicos de Google Maps.</span></p>
+  <div class="cmp" role="table" aria-label="Comparison example">
+    <div class="r h"><div></div><div class="you">Los Pinos Auto Repair</div><div><span class="en">Shop 1 mile away</span><span class="es">Taller a 1 milla</span></div></div>
+    <div class="r"><div class="l"><span class="en">Owner-verified listing</span><span class="es">Ficha reclamada por el dueño</span></div><div class="v you cbad">No</div><div class="v cok"><span class="en">Yes</span><span class="es">Sí</span></div></div><div class="r"><div class="l"><span class="en">Business hours</span><span class="es">Horario</span></div><div class="v you cbad">No</div><div class="v cok"><span class="en">Yes</span><span class="es">Sí</span></div></div><div class="r"><div class="l"><span class="en">Website</span><span class="es">Sitio web</span></div><div class="v you cbad">No</div><div class="v cok"><span class="en">Yes</span><span class="es">Sí</span></div></div><div class="r"><div class="l"><span class="en">Photos</span><span class="es">Fotos</span></div><div class="v you cbad">2</div><div class="v cok">140</div></div><div class="r"><div class="l"><span class="en">Reviews</span><span class="es">Reseñas</span></div><div class="v you cbad">9<small>4.8★</small></div><div class="v cok">310<small>4.7★</small></div></div><div class="r"><div class="l"><span class="en">Replies to reviews</span><span class="es">Responde reseñas</span></div><div class="v you cbad">0/5<small><span class="en">last 5</span><span class="es">últimas 5</span></small></div><div class="v cok">5/5<small><span class="en">last 5</span><span class="es">últimas 5</span></small></div></div>
+  </div>
+  <p style="margin-top:12px;font-size:14px;color:var(--dim)"><span class="en">Example businesses, for illustration.</span><span class="es">Negocios de ejemplo, solo ilustrativos.</span></p>
+  <a class="btn red" href="#contact" style="margin-top:22px"><span class="en">Get my free comparison</span><span class="es">Quiero mi comparativa gratis</span></a>
 </div>
 </section>
 
