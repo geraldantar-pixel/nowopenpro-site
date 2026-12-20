@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Now Open Pro — We put your business on the map</title>
+<meta name="description" content="Google Business Profile setup and bilingual websites (English/Spanish) for local businesses across the US. Ponemos tu negocio en el mapa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0F1B2D;--deep:#0A1322;--line:#22314A;--ink:#F7F5F0;--mute:#B5C0D3;--dim:#8695AD;--red:#FF4D5E;--cream:#F7F5F0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html.es .en,html:not(.es) .es{display:none!important}
+a{color:var(--ink)}a:hover{color:var(--red)}
+h1,h2,h3{font-family:Sora,sans-serif;margin:0;line-height:1.08}
+h2{font-size:clamp(28px,4vw,42px);font-weight:700}
+h3{font-size:21px;font-weight:700}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+.lead{color:var(--mute);font-size:18px;max-width:620px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.red{background:var(--red);color:#12070A}.btn.red:hover{background:#ff6b79;color:#12070A}
+.btn.ghost{border-color:#2A3B57;color:var(--ink);background:transparent}.btn.ghost:hover{border-color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(15,27,45,.9);backdrop-filter:blur(10px);border-bottom:1px solid #1A2638}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;max-width:1180px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Sora,sans-serif;font-weight:700;font-size:18px}
+.brand b{color:var(--red)}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:18px;font-size:15px}
+.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--dim);font:500 13px 'JetBrains Mono',monospace;padding:0 14px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--red);color:#12070A}
+@media(max-width:760px){.links .nl{display:none}}
+/* hero */
+.hero{padding:72px 0 64px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+@media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr);padding-top:48px}}
+.hero h1{font-size:clamp(38px,5.6vw,62px);font-weight:800;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--red);text-shadow:0 0 24px rgba(255,77,94,.5)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;color:var(--mute);font-size:15px}
+.ticks span::before{content:"✓ ";color:var(--red);font-weight:700}
+.stage{position:relative;background:var(--deep);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;align-items:center;gap:22px;background-image:linear-gradient(rgba(120,150,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,150,200,.06) 1px,transparent 1px);background-size:40px 40px}
+.glow{filter:drop-shadow(0 0 6px rgba(255,77,94,.9)) drop-shadow(0 0 24px rgba(255,77,94,.4))}
+.gcard{width:100%;max-width:380px;background:#fff;color:#111827;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.gcard .ph{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:54px 54px;gap:5px}
+.gcard .ph div{border-radius:6px}
+.gcard .nm{font:700 19px Sora,sans-serif}
+.gcard .open{color:#15803D;font-weight:600;font-size:14px}
+.gcard .acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.gcard .acts span{text-align:center;font-size:12px;font-weight:600;color:#1D4ED8;border:1px solid #DBEAFE;border-radius:999px;padding:7px 0}
+.note{font:12px 'JetBrains Mono',monospace;color:var(--dim)}
+/* bands */
+.band{background:var(--deep);border-block:1px solid #1A2638}
+.cream{background:var(--cream);color:#0F1B2D}
+.cream .lead,.cream .muted{color:#3E4A5E}
+.cream a{color:#0F1B2D}
+/* before after */
+.ba-tools{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:28px 0 20px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 15px Inter,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{border-color:var(--red);background:rgba(255,77,94,.14);color:var(--ink)}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;background:var(--deep);border:1px solid var(--line);border-radius:22px;padding:32px;min-height:440px}
+@media(max-width:820px){.ba{grid-template-columns:minmax(0,1fr);padding:20px}}
+.ba .view{display:flex;justify-content:center}
+.ba ul{margin:14px 0 0;padding:0;list-style:none;color:var(--mute)}
+.ba li{padding:6px 0;border-bottom:1px solid #1A2638}
+.ba li::before{content:"→ ";color:var(--red)}
+.bad{width:100%;max-width:380px;background:#EEF0F3;color:#4B5563;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;filter:grayscale(1)}
+.bad .noph{height:110px;border-radius:10px;background:#D5D9E0;display:flex;align-items:center;justify-content:center;font-size:14px}
+.warn{color:#B42318;font:13px 'JetBrains Mono',monospace;filter:none}
+.phone{width:260px;height:440px;border:8px solid #1A2638;border-radius:34px;overflow:hidden;display:flex;flex-direction:column}
+.phone.off{background:#0B1220;color:#5B6B85;align-items:center;justify-content:center;text-align:center;font-family:'JetBrains Mono',monospace;gap:8px;padding:20px}
+.phone.on{background:#F6F8F4;color:#1F2A1C}
+.phone .top{background:#1F5130;color:#F6F8F4;padding:22px 16px 18px}
+.phone .top .t{font:800 22px/1.1 Sora,sans-serif}
+.phone .bd{padding:14px 16px;display:flex;flex-direction:column;gap:9px;font-size:13px}
+.phone .row{display:flex;justify-content:space-between;border-bottom:1px dashed #C9D4C2;padding-bottom:7px}
+.phone .b1{background:#1F5130;color:#fff;text-align:center;font-weight:700;border-radius:10px;padding:11px}
+.phone .b2{border:1px solid #1F5130;color:#1F5130;text-align:center;font-weight:600;border-radius:10px;padding:9px}
+.phone .sw{display:flex;gap:6px;font:11px 'JetBrains Mono',monospace}
+.phone .sw span{border:1px solid #C9D4C2;border-radius:999px;padding:2px 8px}
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:32px}
+.plan{border:1px solid #D9D4C8;border-radius:20px;padding:28px;background:#fff;display:flex;flex-direction:column;gap:12px}
+.plan.hi{border:2px solid #D12F44}
+.plan .tag{font:500 13px 'JetBrains Mono',monospace;color:#5A6577}
+.plan .amt{font:800 46px/1 Sora,sans-serif;color:#0F1B2D}
+.plan .amt small{font-size:17px;font-weight:600;color:#5A6577}
+.plan .alt{font-size:15px;color:#3E4A5E}
+.plan .alt strong{color:#D12F44}
+.plan ul{margin:4px 0 0;padding:0;list-style:none}
+.plan li{padding:7px 0;border-top:1px solid #EEEAE0;font-size:15px}
+.plan li::before{content:"✓ ";color:#D12F44;font-weight:700}
+.plan .btn{margin-top:auto}
+.fine{margin-top:22px;font-size:14px;color:#3E4A5E;max-width:820px}
+.addons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:28px}
+.addon{border:1px dashed #C9C2B3;border-radius:16px;padding:18px}
+.addon h3{font-size:17px}
+.addon p{font-size:14px;color:#3E4A5E;margin-top:6px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px;counter-reset:s}
+.step{border:1px solid var(--line);border-radius:18px;padding:24px;background:rgba(10,19,34,.6)}
+.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#12070A;font:800 18px Sora,sans-serif;margin-bottom:14px}
+.step p{color:var(--mute);margin-top:8px}
+/* samples */
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:28px}
+.sample{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;color:var(--ink);background:var(--deep)}
+.sample:hover{border-color:var(--red);color:var(--ink)}
+.sample p{color:var(--mute)}
+.sample .go{color:var(--red);font-weight:600;margin-top:auto}
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:28px}
+.rule{border-top:3px solid #D12F44;padding-top:14px}
+.rule p{color:#3E4A5E;font-size:15px;margin-top:6px}
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 32px;margin-top:24px}
+details{border-top:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;min-height:28px}
+details p{color:var(--mute);margin-top:10px}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;background:linear-gradient(180deg,rgba(255,77,94,.12),rgba(10,19,34,.9));border:1px solid #2A3B57;border-radius:24px;padding:40px}
+@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr);padding:24px}}
+.mail{font:500 clamp(18px,2.4vw,24px) 'JetBrains Mono',monospace;color:var(--ink);overflow-wrap:anywhere}
+form{display:flex;flex-direction:column;gap:12px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mute)}
+input,textarea,select{background:#0B1424;border:1px solid #2A3B57;border-radius:10px;padding:12px 14px;color:var(--ink);font:16px Inter,sans-serif;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.msg{font-size:14px;color:var(--mute);min-height:22px}
+footer{border-top:1px solid #1A2638;padding:28px 0;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+
+<header>
+<nav aria-label="Main">
+  <a class="brand" href="#top" aria-label="Now Open Pro">
+    <svg width="58" height="30" viewBox="0 0 140 72" class="glow" aria-hidden="true">
+      <rect x="4" y="4" width="132" height="64" rx="32" fill="#FF4D5E"/>
+      <text x="22" y="44" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text>
+      <circle cx="100" cy="36" r="26" fill="#F7F5F0"/>
+      <path d="M100 22a11 11 0 0 1 11 11c0 8-11 19-11 19s-11-11-11-19a11 11 0 0 1 11-11z" fill="#FF4D5E"/>
+      <circle cx="100" cy="33" r="4" fill="#F7F5F0"/>
+    </svg>
+    <span>Now Open <b>Pro</b></span>
+  </a>
+  <div class="links">
+    <a class="nl" href="#work"><span class="en">Examples</span><span class="es">Ejemplos</span></a>
+    <a class="nl" href="#pricing"><span class="en">Pricing</span><span class="es">Precios</span></a>
+    <a class="nl" href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a>
+    <a class="nl" href="#faq">FAQ</a>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" id="b-en" aria-pressed="true">EN</button>
+      <button type="button" id="b-es" aria-pressed="false">ES</button>
+    </div>
+    <a class="btn red" href="#contact" style="min-height:40px;padding:8px 16px"><span class="en">Free check</span><span class="es">Revisión gratis</span></a>
+  </div>
+</nav>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1 class="en">Turn your business <em>ON</em> for the customers searching right now.</h1>
+    <h1 class="es">Enciende tu negocio para los clientes que <em>te buscan ahora</em>.</h1>
+    <p class="lead en" style="margin-top:20px">We set up your Google Business Profile and build your website in English and Spanish, so people nearby can find you, call you and get directions. For local businesses anywhere in the US.</p>
+    <p class="lead es" style="margin-top:20px">Configuramos tu ficha de Google y creamos tu sitio web en inglés y español, para que la gente cerca te encuentre, te llame y llegue. Para negocios locales en todo Estados Unidos.</p>
+    <div class="cta">
+      <a class="btn red" href="#contact"><span class="en">Get my free Google check</span><span class="es">Quiero mi revisión gratis</span></a>
+      <a class="btn ghost" href="#pricing"><span class="en">See prices</span><span class="es">Ver precios</span></a>
+    </div>
+    <div class="ticks">
+      <span class="en">Real English + Spanish</span><span class="es">Inglés y español de verdad</span>
+      <span class="en">Real photos of your business</span><span class="es">Fotos reales de tu negocio</span>
+      <span class="en">Clear one-time prices</span><span class="es">Precios claros, sin sorpresas</span>
+    </div>
+  </div>
+  <div class="stage">
+    <svg width="330" height="90" viewBox="0 0 330 90" role="img" aria-label="Switch going from OFF to ON" style="max-width:100%;height:auto">
+      <rect x="4" y="13" width="132" height="64" rx="32" fill="none" stroke="#5A6478" stroke-width="4"/>
+      <circle cx="40" cy="45" r="24" fill="#5A6478"/>
+      <text x="74" y="52" font-family="Sora, sans-serif" font-weight="700" font-size="18" fill="#7D8596">OFF</text>
+      <path d="M146 45h32M168 35l10 10-10 10" fill="none" stroke="#F7F5F0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(188 9)" class="glow">
+        <rect x="4" y="4" width="132" height="64" rx="32" fill="#FF4D5E"/>
+        <text x="22" y="44" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text>
+        <circle cx="100" cy="36" r="26" fill="#F7F5F0"/>
+        <path d="M100 22a11 11 0 0 1 11 11c0 8-11 19-11 19s-11-11-11-19a11 11 0 0 1 11-11z" fill="#FF4D5E"/>
+        <circle cx="100" cy="33" r="4" fill="#F7F5F0"/>
+      </g>
+    </svg>
+    <div class="gcard" aria-label="Example of a complete Google profile">
+      <div class="ph"><div style="grid-row:span 2;background:#3F6B4A"></div><div style="background:#C99A3B"></div><div style="background:#7A4B2A"></div><div style="background:#2F4C63"></div><div style="background:#B85C38"></div></div>
+      <div class="nm">Los Pinos Auto Repair</div>
+      <div style="font-size:14px;color:#4B5563"><span class="en">Auto repair shop · Se habla español</span><span class="es">Taller mecánico · We speak English</span></div>
+      <div class="open"><span class="en">Open now · Closes 6 PM</span><span class="es">Abierto · Cierra a las 6 PM</span></div>
+      <div class="acts"><span class="en">Call</span><span class="es">Llamar</span><span class="en">Directions</span><span class="es">Cómo llegar</span><span class="en">Website</span><span class="es">Sitio web</span><span class="en">Share</span><span class="es">Compartir</span></div>
+    </div>
+    <div class="note"><span class="en">Example business, for illustration</span><span class="es">Negocio de ejemplo, solo ilustrativo</span></div>
+  </div>
+</div>
+
+<section id="work" class="band">
+<div class="wrap">
+  <h2><span class="en">See the difference: before and after</span><span class="es">Mira la diferencia: antes y después</span></h2>
+  <p class="lead" style="margin-top:12px"><span class="en">Pick a service and flip the switch. These are example businesses that show what we deliver.</span><span class="es">Elige un servicio y cambia el interruptor. Son negocios de ejemplo que muestran lo que entregamos.</span></p>
+  <div class="ba-tools">
+    <div class="seg" role="group" aria-label="Service">
+      <button type="button" id="t-profile" aria-pressed="true"><span class="en">Google profile</span><span class="es">Ficha de Google</span></button>
+      <button type="button" id="t-web" aria-pressed="false"><span class="en">Website</span><span class="es">Sitio web</span></button>
+    </div>
+    <div class="seg" role="group" aria-label="Before / after">
+      <button type="button" id="v-off" aria-pressed="false"><span class="en">Before</span><span class="es">Antes</span></button>
+      <button type="button" id="v-on" aria-pressed="true"><span class="en">After</span><span class="es">Después</span></button>
+    </div>
+  </div>
+  <div class="ba">
+    <div class="view">
+      <div id="p-off" class="bad" hidden>
+        <div class="noph"><span class="en">No photos</span><span class="es">Sin fotos</span></div>
+        <div style="font:600 19px Sora,sans-serif">Los Pinos Auto Repair</div>
+        <div style="font-size:14px"><span class="en">Hours: not listed · Website: none · Phone: missing</span><span class="es">Horario: no aparece · Sitio: ninguno · Teléfono: falta</span></div>
+        <div class="warn"><span class="en">! Customers can't call or see if you're open</span><span class="es">! El cliente no puede llamar ni saber si estás abierto</span></div>
+      </div>
+      <div id="p-on" class="gcard">
+        <div class="ph"><div style="grid-row:span 2;background:#3F6B4A"></div><div style="background:#C99A3B"></div><div style="background:#7A4B2A"></div><div style="background:#2F4C63"></div><div style="background:#B85C38"></div></div>
+        <div class="nm">Los Pinos Auto Repair</div>
+        <div style="font-size:14px;color:#4B5563"><span class="en">Auto repair · Tires · Brakes · Oil change</span><span class="es">Mecánica · Llantas · Frenos · Cambio de aceite</span></div>
+        <div class="open"><span class="en">Open now · Mon–Sat 8 AM–6 PM</span><span class="es">Abierto · Lun–Sáb 8 AM–6 PM</span></div>
+        <div class="acts"><span class="en">Call</span><span class="es">Llamar</span><span class="en">Directions</span><span class="es">Cómo llegar</span><span class="en">Website</span><span class="es">Sitio web</span><span>QR</span></div>
+      </div>
+      <div id="w-off" class="phone off" hidden>
+        <div style="font-size:42px;color:#2A3B57">404</div>
+        <div style="font-size:13px">lospinosauto.com</div>
+        <div style="font-size:13px"><span class="en">This site can't be reached</span><span class="es">No se puede abrir este sitio</span></div>
+      </div>
+      <div id="w-on" class="phone on" hidden>
+        <div class="top">
+          <div class="sw"><span style="background:#F6F8F4;color:#1F5130;border-color:#F6F8F4">EN</span><span style="color:#F6F8F4">ES</span></div>
+          <div class="t" style="margin-top:12px">Los Pinos Auto Repair</div>
+          <div style="font-size:13px;margin-top:6px"><span class="en">Honest repairs. We explain before we fix.</span><span class="es">Reparaciones honestas. Te explicamos antes de arreglar.</span></div>
+        </div>
+        <div class="bd">
+          <div class="row"><span class="en">Brakes</span><span class="es">Frenos</span><span class="en">Free inspection</span><span class="es">Revisión gratis</span></div>
+          <div class="row"><span class="en">Tires</span><span class="es">Llantas</span><span class="en">New &amp; used</span><span class="es">Nuevas y usadas</span></div>
+          <div class="row"><span class="en">Oil change</span><span class="es">Cambio de aceite</span><span class="en">Same day</span><span class="es">El mismo día</span></div>
+          <div class="b1"><span class="en">Call now</span><span class="es">Llamar ahora</span></div>
+          <div class="b2"><span class="en">Message on WhatsApp</span><span class="es">Escribir por WhatsApp</span></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div id="d-profile">
+        <h3><span class="en">Google Profile Setup · $149</span><span class="es">Ficha de Google lista · $149</span></h3>
+        <p class="lead" style="margin-top:10px;font-size:16px"><span class="en">Your profile becomes a complete storefront on Google Search and Maps.</span><span class="es">Tu ficha se vuelve una vitrina completa en Google y Google Maps.</span></p>
+        <ul class="en"><li>Claim or fix your profile, by manager invite</li><li>Real photos of your business</li><li>Hours, services or menu, categories</li><li>Description in English and Spanish</li><li>QR code to ask happy customers for reviews</li></ul>
+        <ul class="es"><li>Reclamar o corregir tu ficha, por invitación de administrador</li><li>Fotos reales de tu negocio</li><li>Horario, servicios o menú, categorías</li><li>Descripción en inglés y español</li><li>Código QR para pedir reseñas a clientes contentos</li></ul>
+      </div>
+      <div id="d-web" hidden>
+        <h3><span class="en">Bilingual Website · $499</span><span class="es">Sitio web bilingüe · $499</span></h3>
+        <p class="lead" style="margin-top:10px;font-size:16px"><span class="en">A fast, mobile-first site that turns visits into calls and messages.</span><span class="es">Un sitio rápido, hecho para el celular, que convierte visitas en llamadas y mensajes.</span></p>
+        <ul class="en"><li>English / Spanish switch</li><li>Call, WhatsApp and directions buttons</li><li>Linked to your Google profile</li><li>Edit your own text and photos easily</li><li>Full backup of the version we deliver</li></ul>
+        <ul class="es"><li>Botón inglés / español</li><li>Botones para llamar, WhatsApp y cómo llegar</li><li>Conectado a tu ficha de Google</li><li>Cambia tus textos y fotos fácilmente</li><li>Respaldo completo de la versión entregada</li></ul>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="pricing" class="cream">
+<div class="wrap">
+  <h2><span class="en">Simple prices. One price nationwide.</span><span class="es">Precios simples. El mismo en todo el país.</span></h2>
+  <p class="lead" style="margin-top:12px"><span class="en">Paid upfront, online. No long contracts.</span><span class="es">Se paga por adelantado, en línea. Sin contratos largos.</span></p>
+  <div class="prices">
+    <div class="plan">
+      <div class="tag"><span class="en">One-time</span><span class="es">Pago único</span></div>
+      <h3><span class="en">Google Profile Setup</span><span class="es">Ficha de Google lista</span></h3>
+      <div class="amt">$149</div>
+      <ul class="en"><li>Profile claimed or fixed</li><li>Real photos, hours, services</li><li>Bilingual description</li><li>Review QR code (print-ready PDF)</li></ul>
+      <ul class="es"><li>Ficha reclamada o corregida</li><li>Fotos reales, horario, servicios</li><li>Descripción bilingüe</li><li>QR de reseñas (PDF listo para imprimir)</li></ul>
+      <a class="btn ghost" href="#contact" style="color:#0F1B2D;border-color:#0F1B2D"><span class="en">Start with my profile</span><span class="es">Empezar con mi ficha</span></a>
+    </div>
+    <div class="plan hi">
+      <div class="tag"><span class="en">Setup + monthly</span><span class="es">Entrada + mensualidad</span></div>
+      <h3><span class="en">Bilingual Website</span><span class="es">Sitio web bilingüe</span></h3>
+      <div class="amt">$499 <small><span class="en">setup</span><span class="es">de entrada</span></small></div>
+      <div class="alt"><span class="en">then <strong>$39/mo</strong> month to month, or <strong>$29/mo</strong> paid yearly ($348)</span><span class="es">luego <strong>$39/mes</strong> mes a mes, o <strong>$29/mes</strong> pagando el año ($348)</span></div>
+      <ul class="en"><li>Mobile-first site in English and Spanish</li><li>Hosting and upkeep included in the monthly</li><li>Call, WhatsApp and map buttons</li><li>You can edit your text and photos</li><li>Backup of the delivered version</li></ul>
+      <ul class="es"><li>Sitio para celular en inglés y español</li><li>Hosting y mantenimiento incluidos en la mensualidad</li><li>Botones de llamada, WhatsApp y mapa</li><li>Puedes editar tus textos y fotos</li><li>Respaldo de la versión entregada</li></ul>
+      <a class="btn red" href="#contact"><span class="en">I want my website</span><span class="es">Quiero mi sitio web</span></a>
+    </div>
+  </div>
+  <p class="fine"><span class="en">If you edit your website and something breaks, we restore it to the delivered version for $59 per request. New features or redesigns are quoted separately.</span><span class="es">Si editas tu sitio y algo se daña, lo restauramos a la versión entregada por $59 por solicitud. Mejoras o rediseños se cotizan aparte.</span></p>
+  <div class="addons">
+    <div class="addon"><h3><span class="en">Countertop review stand</span><span class="es">Exhibidor de mostrador</span></h3><p><span class="en">QR + tap-to-review stand for your counter. Quoted per order.</span><span class="es">Exhibidor con QR y NFC para tu mostrador. Se cotiza por pedido.</span></p></div>
+    <div class="addon"><h3><span class="en">NFC tap cards &amp; plaques</span><span class="es">Tarjetas y placas NFC</span></h3><p><span class="en">Customers tap their phone and your review page opens. Quoted per order.</span><span class="es">El cliente acerca el teléfono y se abre tu página de reseñas. Se cotiza por pedido.</span></p></div>
+    <div class="addon"><h3><span class="en">Monthly Google care</span><span class="es">Cuidado mensual de la ficha</span></h3><p><span class="en">Weekly posts, review replies, holiday hours and a monthly report. Ask us for pricing.</span><span class="es">Publicaciones semanales, respuesta a reseñas, horarios festivos y reporte mensual. Pregunta el precio.</span></p></div>
+  </div>
+</div>
+</section>
+
+<section id="how">
+<div class="wrap">
+  <h2><span class="en">How it works</span><span class="es">Cómo funciona</span></h2>
+  <div class="steps">
+    <div class="step"><h3><span class="en">Free check</span><span class="es">Revisión gratis</span></h3><p><span class="en">Send us your business name and city. We look at your Google profile and tell you what's missing.</span><span class="es">Mándanos el nombre de tu negocio y tu ciudad. Revisamos tu ficha y te decimos qué le falta.</span></p></div>
+    <div class="step"><h3><span class="en">Safe access</span><span class="es">Acceso seguro</span></h3><p><span class="en">You invite us as a manager of your profile. We never ask for your password.</span><span class="es">Nos invitas como administrador de tu ficha. Nunca te pedimos tu contraseña.</span></p></div>
+    <div class="step"><h3><span class="en">Real photos</span><span class="es">Fotos reales</span></h3><p><span class="en">We take them in person in the Tulsa area, or you send them from anywhere with our short guide.</span><span class="es">Las tomamos en persona en el área de Tulsa, o nos las mandas desde cualquier lugar con nuestra guía corta.</span></p></div>
+    <div class="step"><h3><span class="en">You approve, we publish</span><span class="es">Apruebas y publicamos</span></h3><p><span class="en">We write everything in English and Spanish. You review it, then it goes live.</span><span class="es">Escribimos todo en inglés y español. Lo revisas y se publica.</span></p></div>
+  </div>
+</div>
+</section>
+
+<section id="samples" class="band">
+<div class="wrap">
+  <h2><span class="en">Real samples of our work</span><span class="es">Muestras reales de nuestro trabajo</span></h2>
+  <p class="lead" style="margin-top:12px"><span class="en">Made for example businesses, so you can see exactly what you get.</span><span class="es">Hechas para negocios de ejemplo, para que veas exactamente lo que recibes.</span></p>
+  <div class="samples">
+    <a class="sample" href="muestras/calendario.html">
+      <h3><span class="en">Monthly post calendar</span><span class="es">Calendario mensual de publicaciones</span></h3>
+      <p><span class="en">A month of bilingual Google posts and review-reply templates for an auto shop and a taquería.</span><span class="es">Un mes de publicaciones bilingües y plantillas de respuesta a reseñas para un taller y una taquería.</span></p>
+      <span class="go"><span class="en">Open sample →</span><span class="es">Ver muestra →</span></span>
+    </a>
+    <a class="sample" href="muestras/impresos.html">
+      <h3><span class="en">Review print kit</span><span class="es">Impresos para reseñas</span></h3>
+      <p><span class="en">Countertop stand, round NFC plaque, NFC card and a "how it works" sheet.</span><span class="es">Exhibidor de mostrador, placa NFC redonda, tarjeta NFC y lámina "cómo funciona".</span></p>
+      <span class="go"><span class="en">Open sample →</span><span class="es">Ver muestra →</span></span>
+    </a>
+  </div>
+</div>
+</section>
+
+<section class="cream">
+<div class="wrap">
+  <h2><span class="en">How we work, in writing</span><span class="es">Cómo trabajamos, por escrito</span></h2>
+  <div class="rules">
+    <div class="rule"><h3><span class="en">No fake reviews</span><span class="es">Nada de reseñas falsas</span></h3><p><span class="en">We help you ask real customers. We never buy reviews or trade discounts for them; Google penalizes that.</span><span class="es">Te ayudamos a pedirlas a clientes reales. Nunca compramos reseñas ni damos descuentos a cambio; Google lo castiga.</span></p></div>
+    <div class="rule"><h3><span class="en">No passwords</span><span class="es">Sin contraseñas</span></h3><p><span class="en">Access is by manager invite only, and you can remove it any time.</span><span class="es">El acceso es solo por invitación de administrador, y puedes quitarlo cuando quieras.</span></p></div>
+    <div class="rule"><h3><span class="en">Real photos only</span><span class="es">Solo fotos reales</span></h3><p><span class="en">Your business, your people, your work. No stock photos passed off as yours.</span><span class="es">Tu negocio, tu gente, tu trabajo. Nada de fotos de archivo presentadas como tuyas.</span></p></div>
+    <div class="rule"><h3><span class="en">No ranking promises</span><span class="es">Sin promesas de posición</span></h3><p><span class="en">Nobody honest can guarantee #1 on Google. We guarantee a complete, professional presence.</span><span class="es">Nadie honesto puede garantizar el #1 en Google. Garantizamos una presencia completa y profesional.</span></p></div>
+  </div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+  <h2><span class="en">Questions</span><span class="es">Preguntas</span></h2>
+  <div class="faq">
+    <div>
+      <details><summary><span class="en">Do you work outside Oklahoma?</span><span class="es">¿Trabajan fuera de Oklahoma?</span></summary><p><span class="en">Yes. We work with businesses anywhere in the US, remotely: manager invite, photos you send, and a short video call. In the Tulsa / Owasso area we can also visit.</span><span class="es">Sí. Trabajamos con negocios en todo EE.UU. a distancia: invitación de administrador, fotos que nos mandas y una videollamada corta. En el área de Tulsa / Owasso también te visitamos.</span></p></details>
+      <details><summary><span class="en">Who owns my domain?</span><span class="es">¿De quién es mi dominio?</span></summary><p><span class="en">Your domain is registered in your business's name. We manage it for you while you're with us.</span><span class="es">El dominio se registra a nombre de tu negocio. Nosotros lo administramos mientras trabajes con nosotros.</span></p></details>
+      <details><summary><span class="en">Can I change my website myself?</span><span class="es">¿Puedo cambiar mi sitio yo mismo?</span></summary><p><span class="en">Yes, your text and photos, with an easy editor. We keep a backup of the version we delivered; restoring it costs $59.</span><span class="es">Sí, tus textos y fotos, con un editor fácil. Guardamos un respaldo de la versión entregada; restaurarla cuesta $59.</span></p></details>
+    </div>
+    <div>
+      <details><summary><span class="en">Do I need a website, or just the Google profile?</span><span class="es">¿Necesito sitio web o basta con la ficha?</span></summary><p><span class="en">Many businesses start with the $149 profile. A website adds a place to show your full menu or services and makes your profile's Website button work.</span><span class="es">Muchos negocios empiezan con la ficha de $149. El sitio agrega un lugar para mostrar tu menú o servicios completos y hace que funcione el botón "Sitio web" de tu ficha.</span></p></details>
+      <details><summary><span class="en">How do I pay?</span><span class="es">¿Cómo pago?</span></summary><p><span class="en">Online, upfront, with a secure payment link. Monthly plans can be paid by bank transfer (ACH) or card.</span><span class="es">En línea, por adelantado, con un enlace de pago seguro. Las mensualidades se pueden pagar por transferencia bancaria (ACH) o tarjeta.</span></p></details>
+      <details><summary><span class="en">¿Hablan español?</span><span class="es">Do you speak English?</span></summary><p><span class="en">Sí. Everything we make works in English and Spanish, and we'll talk with you in either.</span><span class="es">Yes. Todo lo que hacemos funciona en inglés y español, y te atendemos en el idioma que prefieras.</span></p></details>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+<div class="wrap">
+  <div class="contact">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h2><span class="en">Get your free Google check</span><span class="es">Pide tu revisión gratis</span></h2>
+      <p class="lead"><span class="en">Tell us your business name and city. We'll reply with what your profile is missing. No obligation.</span><span class="es">Dinos el nombre de tu negocio y tu ciudad. Te respondemos con lo que le falta a tu ficha. Sin compromiso.</span></p>
+      <a class="mail" href="mailto:gerald@nowopenpro.com">gerald@nowopenpro.com</a>
+      <div><button type="button" class="btn ghost" id="copy"><span class="en">Copy email</span><span class="es">Copiar correo</span></button></div>
+    </div>
+    <form id="f" novalidate>
+      <label><span><span class="en">Business name</span><span class="es">Nombre del negocio</span></span><input id="f-biz" name="biz" required autocomplete="organization"></label>
+      <label><span><span class="en">City and state</span><span class="es">Ciudad y estado</span></span><input id="f-city" name="city" required></label>
+      <label><span><span class="en">Phone or WhatsApp</span><span class="es">Teléfono o WhatsApp</span></span><input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+      <label><span><span class="en">What do you need?</span><span class="es">¿Qué necesitas?</span></span>
+        <select id="f-need" name="need">
+          <option value="profile">Google profile / Ficha de Google ($149)</option>
+          <option value="web">Website / Sitio web ($499)</option>
+          <option value="both">Both / Los dos</option>
+          <option value="check">Just the free check / Solo la revisión</option>
+        </select>
+      </label>
+      <button class="btn red" type="submit"><span class="en">Send by email</span><span class="es">Enviar por correo</span></button>
+      <div class="msg" id="f-msg" role="status"></div>
+    </form>
+  </div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+  <span>© 2026 Now Open Pro · nowopenpro.com</span>
+  <span>We put your business on the map · Ponemos tu negocio en el mapa</span>
+</div>
+</footer>
+
+<script>
+{
+const $ = (i) => document.getElementById(i);
+const root = document.documentElement;
+let lang = 'en';
+try { lang = localStorage.getItem('nop-lang') || ((navigator.language || '').startsWith('es') ? 'es' : 'en'); } catch (e) {}
+const setLang = (l) => {
+  lang = l;
+  root.classList.toggle('es', l === 'es');
+  root.lang = l;
+  $('b-en').setAttribute('aria-pressed', l === 'en');
+  $('b-es').setAttribute('aria-pressed', l === 'es');
+  try { localStorage.setItem('nop-lang', l); } catch (e) {}
+};
+$('b-en').addEventListener('click', () => setLang('en'));
+$('b-es').addEventListener('click', () => setLang('es'));
+setLang(lang);
+
+let tab = 'profile', on = true;
+const draw = () => {
+  $('t-profile').setAttribute('aria-pressed', tab === 'profile');
+  $('t-web').setAttribute('aria-pressed', tab === 'web');
+  $('v-on').setAttribute('aria-pressed', on);
+  $('v-off').setAttribute('aria-pressed', !on);
+  $('p-off').hidden = !(tab === 'profile' && !on);
+  $('p-on').hidden = !(tab === 'profile' && on);
+  $('w-off').hidden = !(tab === 'web' && !on);
+  $('w-on').hidden = !(tab === 'web' && on);
+  $('d-profile').hidden = tab !== 'profile';
+  $('d-web').hidden = tab !== 'web';
+};
+$('t-profile').addEventListener('click', () => { tab = 'profile'; draw(); });
+$('t-web').addEventListener('click', () => { tab = 'web'; draw(); });
+$('v-on').addEventListener('click', () => { on = true; draw(); });
+$('v-off').addEventListener('click', () => { on = false; draw(); });
+draw();
+
+const T = { en: { need: 'Please add your business name and city.', sent: 'Your email app should open with the message ready. If it does not, write to gerald@nowopenpro.com.', copied: 'Email copied.', nocopy: 'Copy failed. The address is gerald@nowopenpro.com.' },
+            es: { need: 'Escribe el nombre de tu negocio y tu ciudad.', sent: 'Tu app de correo debería abrirse con el mensaje listo. Si no, escribe a gerald@nowopenpro.com.', copied: 'Correo copiado.', nocopy: 'No se pudo copiar. El correo es gerald@nowopenpro.com.' } };
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('gerald@nowopenpro.com'); $('f-msg').textContent = T[lang].copied; }
+  catch (e) { $('f-msg').textContent = T[lang].nocopy; }
+});
+$('f').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const biz = $('f-biz').value.trim(), city = $('f-city').value.trim();
+  if (!biz || !city) { $('f-msg').textContent = T[lang].need; return; }
+  const need = $('f-need').options[$('f-need').selectedIndex].text;
+  const body = `Business / Negocio: ${biz}\nCity / Ciudad: ${city}\nPhone / Teléfono: ${$('f-phone').value.trim()}\nNeed / Necesito: ${need}`;
+  location.href = 'mailto:gerald@nowopenpro.com?subject=' + encodeURIComponent('Free Google check – ' + biz) + '&body=' + encodeURIComponent(body);
+  $('f-msg').textContent = T[lang].sent;
+});
+}
+</script>
+</body>
+</html>

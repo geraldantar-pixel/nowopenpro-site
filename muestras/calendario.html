@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample: monthly Google post calendar — Now Open Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="m.css">
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{background:#fff;border:1px solid #E2DDD1;border-radius:999px;padding:6px 14px;font-size:15px}
+.biz{border-top:1px solid #E2DDD1}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:24px}
+.post{background:#fff;border:1px solid #E2DDD1;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.post .top{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute)}
+.post .type{color:var(--red2);font-weight:600}
+.post h3{font-size:18px}
+.post .photo{font-size:14px;color:var(--mute);border-left:0;background:#F1EEE6;border-radius:10px;padding:8px 10px}
+.post .txt{font-size:15px}
+.post .btnf{align-self:flex-start;font-size:13px;font-weight:600;color:#1D4ED8;border:1px solid #DBEAFE;border-radius:999px;padding:5px 12px;margin-top:auto}
+.extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:22px}
+.extra div{background:#fff;border-radius:16px;padding:20px;border-top:4px solid var(--red2)}
+.extra p{color:var(--mute);font-size:15px;margin-top:6px}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.rv{background:#fff;border:1px solid #E2DDD1;border-radius:16px;padding:18px}
+.rv .q{font-size:14px;color:var(--mute)}
+.rv .stars{color:#B45309;letter-spacing:2px}
+.rv .a{margin-top:10px;padding-top:10px;border-top:1px dashed #E2DDD1;font-size:15px}
+.rv .a b{font-size:13px;color:var(--red2)}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main"><a class="brand" href="../" aria-label="Now Open Pro"><svg width="54" height="28" viewBox="0 0 140 72" aria-hidden="true"><rect x="4" y="4" width="132" height="64" rx="32" fill="#FF4D5E"/><text x="22" y="44" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text><circle cx="100" cy="36" r="26" fill="#F7F5F0"/><path d="M100 22a11 11 0 0 1 11 11c0 8-11 19-11 19s-11-11-11-19a11 11 0 0 1 11-11z" fill="#FF4D5E"/><circle cx="100" cy="33" r="4" fill="#F7F5F0"/></svg><span>Now Open <b>Pro</b></span></a>
+<div class="right"><a href="../#samples"><span class="en">← All samples</span><span class="es">← Todas las muestras</span></a>
+<div class="lang" role="group" aria-label="Language / Idioma"><button type="button" id="b-en" aria-pressed="true">EN</button><button type="button" id="b-es" aria-pressed="false">ES</button></div></div></nav></header>
+<div class="hero"><div class="wrap">
+  <h1><span class="en">A month of Google posts, done for you</span><span class="es">Un mes de publicaciones en Google, hechas por nosotros</span></h1>
+  <p><span class="en">This is what our monthly care looks like: 4 posts a month on your Google profile, one per week, in English and Spanish, plus replies to every review.</span><span class="es">Así se ve nuestro cuidado mensual: 4 publicaciones al mes en tu ficha de Google, una por semana, en inglés y español, más respuesta a cada reseña.</span></p>
+  <span class="tag"><span class="en">Example businesses and prices, for illustration</span><span class="es">Negocios y precios de ejemplo, solo ilustrativos</span></span>
+</div></div>
+
+<section><div class="wrap">
+  <h2><span class="en">How it works</span><span class="es">Cómo funciona</span></h2>
+  <div class="chips">
+    <span class="en">1 post every Monday</span><span class="es">1 publicación cada lunes</span>
+    <span class="en">Real photos of your business</span><span class="es">Fotos reales de tu negocio</span>
+    <span class="en">You send 2–3 photos a month by WhatsApp</span><span class="es">Tú mandas 2 o 3 fotos al mes por WhatsApp</span>
+    <span class="en">You approve the offers</span><span class="es">Tú apruebas las ofertas</span>
+  </div>
+</div></section>
+
+<section class="biz"><div class="wrap"><h2>Los Pinos Auto Repair <span style="font-size:.6em;color:var(--mute);font-weight:600">· <span class="en">Auto shop</span><span class="es">Taller mecánico</span></span></h2><p class="lead"><span class="en">November focuses on getting cars ready for the cold and for Thanksgiving trips.</span><span class="es">Noviembre se enfoca en preparar el carro para el frío y los viajes de Thanksgiving.</span></p><div class="weeks"><article class="post"><div class="top"><span><span class="en">Mon Nov 2</span><span class="es">Lun 2 nov</span></span><span class="type"><span class="en">Offer</span><span class="es">Oferta</span></span></div><h3><span class="en">Winter check</span><span class="es">Revisión de invierno</span></h3>
+<div class="photo"><span class="en">Photo: Mechanic testing a battery</span><span class="es">Foto: Mecánico revisando batería</span></div><p class="txt"><span class="en">Winter is coming! Get our Winter Check this November: battery test, tire pressure, antifreeze and brake inspection for just $29.99. Free with any oil change. Offer ends Nov 30. Call to book!</span><span class="es">¡Llegó el frío! En noviembre te hacemos la Revisión de Invierno: batería, presión de llantas, anticongelante y frenos por solo $29.99. Gratis con cualquier cambio de aceite. Válido hasta el 30 de noviembre. ¡Llama y aparta tu cita!</span></p><span class="btnf"><span class="en">Call</span><span class="es">Llamar</span></span></article><article class="post"><div class="top"><span><span class="en">Mon Nov 9</span><span class="es">Lun 9 nov</span></span><span class="type"><span class="en">Featured service</span><span class="es">Servicio destacado</span></span></div><h3><span class="en">Computer diagnostics</span><span class="es">Diagnóstico computarizado</span></h3>
+<div class="photo"><span class="en">Photo: Scanner plugged into a car</span><span class="es">Foto: Escáner conectado a un carro</span></div><p class="txt"><span class="en">Check engine light on? Don&#x27;t guess. We use computer diagnostics to find the real problem before you spend a dollar on parts. Fast, honest answers. Se habla español.</span><span class="es">¿Se te prendió la luz del motor? No adivines. Con diagnóstico computarizado encontramos el problema real antes de que gastes en piezas. Respuestas rápidas y honestas. We speak English.</span></p><span class="btnf"><span class="en">Call</span><span class="es">Llamar</span></span></article><article class="post"><div class="top"><span><span class="en">Mon Nov 16</span><span class="es">Lun 16 nov</span></span><span class="type"><span class="en">Proof of work</span><span class="es">Prueba de trabajo</span></span></div><h3><span class="en">Brakes, before and after</span><span class="es">Frenos, antes y después</span></h3>
+<div class="photo"><span class="en">Photo: Before/after brake photos</span><span class="es">Foto: Antes y después de frenos</span></div><p class="txt"><span class="en">Before and after: this customer heard grinding when braking. Worn pads had damaged the rotors. New pads and rotors, and the car stops smooth and safe again. Hear a noise? Bring it in before it gets expensive.</span><span class="es">Antes y después: este cliente escuchaba un chirrido al frenar. Las pastillas gastadas ya estaban dañando los discos. Pastillas y discos nuevos, y el carro frena suave y seguro otra vez. ¿Escuchas un ruido? Tráelo antes de que salga más caro.</span></p><span class="btnf"><span class="en">Call</span><span class="es">Llamar</span></span></article><article class="post"><div class="top"><span><span class="en">Mon Nov 23</span><span class="es">Lun 23 nov</span></span><span class="type"><span class="en">Seasonal</span><span class="es">Temporada</span></span></div><h3><span class="en">Thanksgiving trip and hours</span><span class="es">Viaje de Thanksgiving y horario</span></h3>
+<div class="photo"><span class="en">Photo: Storefront with hours sign</span><span class="es">Foto: Fachada con letrero de horario</span></div><p class="txt"><span class="en">Driving to see family for Thanksgiving? Get a free pre-trip check (tires, fluids, lights) the week of Nov 23. Holiday hours: closed Thursday Nov 26, open Friday Nov 27 until 2 PM.</span><span class="es">¿Vas de viaje a ver a la familia en Thanksgiving? Revisión gratis antes del viaje (llantas, líquidos, luces) la semana del 23 de noviembre. Horario festivo: cerrado el jueves 26, abierto el viernes 27 hasta las 2 PM.</span></p><span class="btnf"><span class="en">Call</span><span class="es">Llamar</span></span></article></div></div></section>
+<section class="biz"><div class="wrap"><h2>Taquería La Esquina <span style="font-size:.6em;color:var(--mute);font-weight:600">· <span class="en">Taquería</span><span class="es">Taquería</span></span></h2><p class="lead"><span class="en">November pushes a weekly deal, big party orders and holiday hours.</span><span class="es">Noviembre empuja una oferta semanal, los pedidos grandes para fiestas y el horario festivo.</span></p><div class="weeks"><article class="post"><div class="top"><span><span class="en">Mon Nov 2</span><span class="es">Lun 2 nov</span></span><span class="type"><span class="en">Offer</span><span class="es">Oferta</span></span></div><h3><span class="en">Taco Tuesday</span><span class="es">Martes de tacos</span></h3>
+<div class="photo"><span class="en">Photo: Plate of 3 tacos with a drink</span><span class="es">Foto: Plato de 3 tacos con bebida</span></div><p class="txt"><span class="en">Taco Tuesday all November! 3 tacos of your choice plus a drink for $9.99. Dine in or to go. Come hungry!</span><span class="es">¡Martes de tacos todo noviembre! 3 tacos a tu gusto más bebida por $9.99. Para comer aquí o para llevar. ¡Ven con hambre!</span></p><span class="btnf"><span class="en">Order online</span><span class="es">Pedir en línea</span></span></article><article class="post"><div class="top"><span><span class="en">Mon Nov 9</span><span class="es">Lun 9 nov</span></span><span class="type"><span class="en">Featured product</span><span class="es">Producto destacado</span></span></div><h3><span class="en">Birria</span><span class="es">Birria</span></h3>
+<div class="photo"><span class="en">Photo: Birria tray with consomé</span><span class="es">Foto: Bandeja de birria con consomé</span></div><p class="txt"><span class="en">Have you tried our birria? Slow-cooked beef, crispy tacos and a hot cup of consomé for dipping. Perfect for cold November days. Available Friday to Sunday.</span><span class="es">¿Ya probaste nuestra birria? Res cocinada a fuego lento, tacos dorados y su consomé calientito para mojar. Perfecta para el frío de noviembre. Disponible de viernes a domingo.</span></p><span class="btnf"><span class="en">Call</span><span class="es">Llamar</span></span></article><article class="post"><div class="top"><span><span class="en">Mon Nov 16</span><span class="es">Lun 16 nov</span></span><span class="type"><span class="en">Proof of work</span><span class="es">Prueba de trabajo</span></span></div><h3><span class="en">Party taco bar</span><span class="es">Taquiza para fiesta</span></h3>
+<div class="photo"><span class="en">Photo: Big party order</span><span class="es">Foto: Pedido grande para una fiesta</span></div><p class="txt"><span class="en">Taco bar for 40 guests at a birthday party this weekend. We bring the food, the salsas and the setup. Planning a party or office lunch? Call us for a quote.</span><span class="es">Taquiza para 40 invitados en un cumpleaños este fin de semana. Llevamos la comida, las salsas y el montaje. ¿Tienes una fiesta o almuerzo de oficina? Llámanos y te cotizamos.</span></p><span class="btnf"><span class="en">Call</span><span class="es">Llamar</span></span></article><article class="post"><div class="top"><span><span class="en">Mon Nov 23</span><span class="es">Lun 23 nov</span></span><span class="type"><span class="en">Seasonal</span><span class="es">Temporada</span></span></div><h3><span class="en">Holiday orders and hours</span><span class="es">Pedidos de fiestas y horario</span></h3>
+<div class="photo"><span class="en">Photo: Storefront or menu with hours</span><span class="es">Foto: Fachada o menú con horario</span></div><p class="txt"><span class="en">Order early for your holiday parties! Taco bars and family trays available through December. Holiday hours: closed Thursday Nov 26, regular hours Friday Nov 27.</span><span class="es">¡Aparta con tiempo tu pedido para las fiestas! Taquizas y charolas familiares disponibles hasta diciembre. Horario festivo: cerrado el jueves 26, horario normal el viernes 27.</span></p><span class="btnf"><span class="en">Call</span><span class="es">Llamar</span></span></article></div></div></section>
+
+
+<section class="biz"><div class="wrap">
+  <h2><span class="en">Also included every month</span><span class="es">También incluido cada mes</span></h2>
+  <div class="extra">
+    <div><h3><span class="en">Every review answered</span><span class="es">Respuesta a cada reseña</span></h3><p><span class="en">In the language it was written in, within 48 hours.</span><span class="es">En el idioma en que llegó, en menos de 48 horas.</span></p></div>
+    <div><h3><span class="en">Holiday hours</span><span class="es">Horarios festivos</span></h3><p><span class="en">Set before each holiday: Thanksgiving, Christmas, New Year's.</span><span class="es">Cargados antes de cada día festivo: Thanksgiving, Navidad, Año Nuevo.</span></p></div>
+    <div><h3><span class="en">One-page monthly report</span><span class="es">Reporte mensual de una página</span></h3><p><span class="en">Profile views, calls, direction requests and website clicks, compared with last month.</span><span class="es">Vistas de la ficha, llamadas, pedidos de indicaciones y clics al sitio, comparados con el mes anterior.</span></p></div>
+  </div>
+  <h3 style="margin-top:36px;font-size:22px"><span class="en">Sample review replies</span><span class="es">Ejemplos de respuesta a reseñas</span></h3>
+  <div class="rev">
+    <div class="rv"><div class="stars" aria-label="5 stars">★★★★★</div><div class="q">Mike · Los Pinos Auto Repair</div><div class="a"><b>EN</b><br>Thank you, Mike! We're glad your brakes feel like new. See you at your next oil change!</div></div>
+    <div class="rv"><div class="stars" aria-label="5 estrellas">★★★★★</div><div class="q">María · Taquería La Esquina</div><div class="a"><b>ES</b><br>¡Gracias, María! Nos alegra que te haya encantado la birria. ¡Te esperamos el próximo fin de semana!</div></div>
+    <div class="rv"><div class="stars" aria-label="2 stars">★★☆☆☆</div><div class="q">James · Los Pinos Auto Repair</div><div class="a"><b>EN</b><br>We're sorry your wait was longer than expected, James. That's not the experience we want for you. Please call us at the shop so we can make it right.</div></div>
+    <div class="rv"><div class="stars" aria-label="2 estrellas">★★☆☆☆</div><div class="q">Carlos · Taquería La Esquina</div><div class="a"><b>ES</b><br>Lamentamos que tu pedido llegara frío, Carlos. No es lo que queremos para nuestros clientes. Llámanos directamente y con gusto lo arreglamos.</div></div>
+  </div>
+</div></section>
+<div class="cta"><h2><span class="en">Want this for your business?</span><span class="es">¿Quieres esto para tu negocio?</span></h2>
+<a class="btn" href="../#contact"><span class="en">Get my free Google check</span><span class="es">Quiero mi revisión gratis</span></a></div>
+<footer><div class="wrap"><span>© 2026 Now Open Pro · nowopenpro.com</span><span>We put your business on the map · Ponemos tu negocio en el mapa</span></div></footer>
+<script>{const $=i=>document.getElementById(i),r=document.documentElement;let l='en';try{l=localStorage.getItem('nop-lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){}
+const s=x=>{r.classList.toggle('es',x==='es');r.lang=x;$('b-en').setAttribute('aria-pressed',x==='en');$('b-es').setAttribute('aria-pressed',x==='es');try{localStorage.setItem('nop-lang',x)}catch(e){}};
+$('b-en').addEventListener('click',()=>s('en'));$('b-es').addEventListener('click',()=>s('es'));s(l);}</script>
+</body>
+</html>

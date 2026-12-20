@@ -1,0 +1,31 @@
+:root{color-scheme:light;--navy:#0F1B2D;--red:#FF4D5E;--red2:#D12F44;--cream:#F7F5F0;--mute:#3E4A5E}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html.es .en,html:not(.es) .es{display:none!important}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.1;margin:0}
+p{margin:0}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--red2);outline-offset:2px}
+header{background:var(--navy);color:var(--cream)}
+nav{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);font:700 18px Sora,sans-serif}
+.brand b{color:var(--red)}
+.right{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.right a{color:#C9D3E3;text-decoration:none;font-size:15px}
+.lang{display:flex;border:1px solid #22314A;border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:#8695AD;font:500 13px 'JetBrains Mono',monospace;padding:0 14px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--red);color:#12070A}
+.hero{background:var(--navy);color:var(--cream);padding:40px 0 48px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero h1{font-size:clamp(30px,4.6vw,46px);font-weight:800}
+.hero p{color:#B5C0D3;font-size:18px;max-width:680px;margin-top:14px}
+.tag{display:inline-block;margin-top:16px;font-size:14px;color:#C9D3E3;border:1px solid #2A3B57;border-radius:999px;padding:4px 12px}
+section{padding:48px 0}
+section h2{font-size:clamp(24px,3.4vw,34px)}
+.lead{color:var(--mute);margin-top:8px;max-width:720px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:12px;background:var(--red2);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#b8263a;color:#fff}
+.cta{background:var(--navy);color:var(--cream);text-align:center;padding:48px 20px}
+.cta h2{margin-bottom:18px}
+footer{background:var(--navy);color:#8695AD;font-size:14px;border-top:1px solid #1A2638}
+footer .wrap{padding:22px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}

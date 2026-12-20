@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample: review print kit — Now Open Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="m.css">
+<style>
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:28px;align-items:start}
+.item{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+.item .cap{max-width:380px}
+.item .cap p{color:var(--mute);font-size:15px;margin-top:4px}
+.stars{display:flex;gap:6px;justify-content:center;color:#FFC24D;font-size:24px;line-height:1}
+.dark{background:var(--navy);color:var(--cream)}
+.stand{width:100%;max-width:360px;aspect-ratio:2/3;border-radius:24px;padding:28px 24px 18px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;box-shadow:0 18px 40px rgba(15,27,45,.25)}
+.logo-slot{width:180px;height:52px;border:2px dashed #3A4A63;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#9AA1AE}
+.stand h3{font-size:26px;font-weight:800}
+.sub{font:600 18px Sora,sans-serif;color:var(--red)}
+.small{font-size:14px;color:#C9CDD6;line-height:1.45}
+.qr{background:#fff;border-radius:16px;padding:12px;box-shadow:0 0 0 3px var(--red)}
+.tap{display:flex;align-items:center;gap:10px;font-size:13px;text-align:left}
+.by{margin-top:auto;font-size:11px;color:#9AA1AE}.by b{color:var(--cream)}
+.plaque{width:300px;height:300px;border-radius:50%;border:6px solid var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;box-shadow:0 18px 40px rgba(15,27,45,.25)}
+.plaque h3{font-size:28px;font-weight:800;line-height:1.05}
+.card{width:100%;max-width:440px;aspect-ratio:7/4;border-radius:20px;padding:22px;display:flex;gap:18px;align-items:center;box-shadow:0 18px 40px rgba(15,27,45,.25);text-align:left}
+.card h3{font-size:22px;font-weight:800}
+.card .qr{flex:none;padding:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:24px}
+.st{background:#fff;border-radius:18px;padding:24px}
+.st .n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--red);font:600 18px 'JetBrains Mono',monospace;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.st p{color:var(--mute);font-size:15px;margin-top:6px}
+.rule{margin-top:20px;color:var(--mute);font-size:15px;max-width:860px}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main"><a class="brand" href="../" aria-label="Now Open Pro"><svg width="54" height="28" viewBox="0 0 140 72" aria-hidden="true"><rect x="4" y="4" width="132" height="64" rx="32" fill="#FF4D5E"/><text x="22" y="44" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text><circle cx="100" cy="36" r="26" fill="#F7F5F0"/><path d="M100 22a11 11 0 0 1 11 11c0 8-11 19-11 19s-11-11-11-19a11 11 0 0 1 11-11z" fill="#FF4D5E"/><circle cx="100" cy="33" r="4" fill="#F7F5F0"/></svg><span>Now Open <b>Pro</b></span></a>
+<div class="right"><a href="../#samples"><span class="en">← All samples</span><span class="es">← Todas las muestras</span></a>
+<div class="lang" role="group" aria-label="Language / Idioma"><button type="button" id="b-en" aria-pressed="true">EN</button><button type="button" id="b-es" aria-pressed="false">ES</button></div></div></nav></header>
+<div class="hero"><div class="wrap">
+  <h1><span class="en">Review print kit: QR + tap-to-review</span><span class="es">Impresos para reseñas: QR y NFC</span></h1>
+  <p><span class="en">Printed pieces with your logo that make it easy for happy customers to leave a Google review: they scan the QR or tap their phone. No app needed.</span><span class="es">Piezas impresas con tu logo para que tus clientes contentos dejen una reseña en Google: escanean el QR o acercan el teléfono. Sin ninguna app.</span></p>
+  <span class="tag"><span class="en">Sample designs. The sample QR opens nowopenpro.com; yours opens your own review link.</span><span class="es">Diseños de muestra. El QR de muestra abre nowopenpro.com; el tuyo abre tu propio enlace de reseñas.</span></span>
+</div></div>
+
+<section><div class="wrap">
+  <h2><span class="en">The pieces</span><span class="es">Las piezas</span></h2>
+  <div class="kit">
+    <div class="item">
+      <div class="stand dark">
+        <div class="logo-slot"><span class="en">Your logo</span><span class="es">Tu logo</span></div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <div><h3>Enjoyed your visit?</h3><div class="sub">¿Le gustó su visita?</div></div>
+        <div class="small">Leave us a review on Google<br>Déjenos una reseña en Google</div>
+        <div class="qr"><svg role="img" aria-label="QR code" width="160" height="160" viewBox="0 0 25 25" shape-rendering="crispEdges" style="display:block"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM24 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM0 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM0 13h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM0 16h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM9 16h1v1h-1zM12 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1z" fill="#0F1B2D"/></svg></div>
+        <div class="tap"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="#FF4D5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="16" width="20" height="30" rx="4"/><path d="M21 41h6M17 9a10 10 0 0 1 14 0M12 4a17 17 0 0 1 24 0"/></svg><span><b>Scan or tap your phone</b><br><span style="color:#C9CDD6">Escanee o acerque su teléfono</span></span></div>
+        <div class="by">by <b>Now Open Pro</b></div>
+      </div>
+      <div class="cap"><h3><span class="en">Countertop stand 4×6</span><span class="es">Exhibidor de mostrador 4×6</span></h3><p><span class="en">Sits by the register, where customers pay. QR plus NFC chip.</span><span class="es">Va junto a la caja, donde el cliente paga. QR más chip NFC.</span></p></div>
+    </div>
+    <div class="item">
+      <div class="plaque dark">
+        <svg aria-hidden="true" width="60" height="60" viewBox="0 0 48 48" fill="none" stroke="#FF4D5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="16" width="20" height="30" rx="4"/><path d="M21 41h6M17 9a10 10 0 0 1 14 0M12 4a17 17 0 0 1 24 0"/></svg>
+        <h3>Tap here<br><span style="color:var(--red)">Toque aquí</span></h3>
+        <div class="small">to review us on Google<br>para dejarnos una reseña</div>
+        <div class="stars" style="font-size:18px" aria-hidden="true">★★★★★</div>
+      </div>
+      <div class="cap"><h3><span class="en">Round NFC plaque</span><span class="es">Placa NFC redonda</span></h3><p><span class="en">Sticks to a counter, table or door. Customers tap their phone and the review page opens.</span><span class="es">Se pega en mostrador, mesa o puerta. El cliente acerca el teléfono y se abre la página de reseñas.</span></p></div>
+    </div>
+    <div class="item">
+      <div class="card dark">
+        <div style="flex:1;display:flex;flex-direction:column;gap:8px">
+          <div class="stars" style="justify-content:flex-start;font-size:18px" aria-hidden="true">★★★★★</div>
+          <h3>Review us on Google</h3>
+          <div class="sub" style="font-size:16px">Déjenos su reseña</div>
+          <div class="small" style="font-size:12px">Tap the card to your phone · Acerque la tarjeta a su teléfono</div>
+        </div>
+        <div class="qr"><svg role="img" aria-label="QR code" width="176" height="176" viewBox="0 0 25 25" shape-rendering="crispEdges" style="display:block"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM24 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM0 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM0 13h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM0 16h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM9 16h1v1h-1zM12 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1z" fill="#0F1B2D"/></svg></div>
+      </div>
+      <div class="cap"><h3><span class="en">NFC review card</span><span class="es">Tarjeta NFC de reseñas</span></h3><p><span class="en">Card-sized, for the counter, the delivery bag or the technician's pocket.</span><span class="es">Tamaño tarjeta, para el mostrador, la bolsa de entrega o el bolsillo del técnico.</span></p></div>
+    </div>
+  </div>
+</div></section>
+
+<section style="background:#EFEBE1"><div class="wrap">
+  <h2><span class="en">A review in under 30 seconds</span><span class="es">Una reseña en menos de 30 segundos</span></h2>
+  <div class="steps">
+    <div class="st"><div class="n">1</div><h3><span class="en">Scan or tap</span><span class="es">Escanea o acerca</span></h3><p><span class="en">The customer points the camera at the QR, or taps their phone on the NFC plaque. No app needed.</span><span class="es">El cliente apunta la cámara al QR, o acerca su teléfono a la placa NFC. No necesita ninguna app.</span></p></div>
+    <div class="st"><div class="n">2</div><h3><span class="en">Google opens</span><span class="es">Se abre Google</span></h3><p><span class="en">The phone opens the review window for that business on Google.</span><span class="es">El teléfono abre directo la ventana para escribir la reseña de ese negocio en Google.</span></p></div>
+    <div class="st"><div class="n">3</div><h3><span class="en">Rate and done</span><span class="es">Califica y listo</span></h3><p><span class="en">They pick the stars, add a comment if they want, and post. The review shows on the business profile.</span><span class="es">Elige las estrellas, escribe un comentario si quiere y publica. La reseña aparece en la ficha del negocio.</span></p></div>
+  </div>
+  <p class="rule"><span class="en">Google's rule: you can ask any real customer for a review, but never in exchange for discounts or gifts, and never asking only for good reviews.</span><span class="es">Regla de Google: se puede pedir la reseña a cualquier cliente real, pero nunca a cambio de descuentos o regalos, y sin pedir solo reseñas buenas.</span></p>
+</div></section>
+<div class="cta"><h2><span class="en">Want this for your business?</span><span class="es">¿Quieres esto para tu negocio?</span></h2>
+<a class="btn" href="../#contact"><span class="en">Get my free Google check</span><span class="es">Quiero mi revisión gratis</span></a></div>
+<footer><div class="wrap"><span>© 2026 Now Open Pro · nowopenpro.com</span><span>We put your business on the map · Ponemos tu negocio en el mapa</span></div></footer>
+<script>{const $=i=>document.getElementById(i),r=document.documentElement;let l='en';try{l=localStorage.getItem('nop-lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){}
+const s=x=>{r.classList.toggle('es',x==='es');r.lang=x;$('b-en').setAttribute('aria-pressed',x==='en');$('b-es').setAttribute('aria-pressed',x==='es');try{localStorage.setItem('nop-lang',x)}catch(e){}};
+$('b-en').addEventListener('click',()=>s('en'));$('b-es').addEventListener('click',()=>s('es'));s(l);}</script>
+</body>
+</html>
