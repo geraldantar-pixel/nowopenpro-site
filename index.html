@@ -7,6 +7,7 @@
 <meta name="description" content="Google Business Profile setup and bilingual websites (English/Spanish) for local businesses across the US. Ponemos tu negocio en el mapa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
 :root{color-scheme:dark;--bg:#0F1B2D;--deep:#0A1322;--line:#22314A;--ink:#F7F5F0;--mute:#B5C0D3;--dim:#8695AD;--red:#FF4D5E;--cream:#F7F5F0}
 *{box-sizing:border-box;min-width:0}
@@ -173,6 +174,103 @@ textarea{min-height:96px;resize:vertical}
 .msg{font-size:14px;color:var(--mute);min-height:22px}
 footer{border-top:1px solid #1A2638;padding:28px 0;color:var(--dim);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+/* ===== motion & illustrations ===== */
+@keyframes nopFade{from{opacity:0}}
+@keyframes nopUp{from{opacity:0;transform:translateY(16px)}}
+@keyframes nopKnob{from{transform:translateX(-64px)}}
+@keyframes nopKnobBig{from{transform:translateX(-70px)}}
+@keyframes nopSk{from{opacity:1}to{opacity:0}}
+@keyframes nopIn{from{opacity:0}}
+@keyframes nopFlick{0%{opacity:0}8%{opacity:1}12%{opacity:.15}20%{opacity:1}26%{opacity:.3}34%,100%{opacity:1}}
+@keyframes nopDraw{from{stroke-dashoffset:1}}
+@keyframes nopDoor{from{transform:scaleY(1)}}
+@keyframes nopDrop{0%{opacity:0;transform:translateY(-150px)}55%{opacity:1;transform:translateY(0)}72%{transform:translateY(-14px)}86%{transform:translateY(0)}93%{transform:translateY(-4px)}100%{transform:translateY(0)}}
+@keyframes nopPop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes nopRipple{0%{opacity:.9;transform:scale(.2)}100%{opacity:0;transform:scale(1.8)}}
+@keyframes nopTwinkle{50%{opacity:.25}}
+@keyframes nopWave{0%,100%{opacity:.25}50%{opacity:1}}
+.hl-k{animation:nopKnob .55s .35s cubic-bezier(.5,0,.2,1.3) both}
+.hl-on{animation:nopIn .3s .6s both}
+.hero h1,.hero .lead,.hero .cta,.hero .ticks{animation:nopUp .7s both}
+.hero .lead{animation-delay:.1s}.hero .cta{animation-delay:.2s}.hero .ticks{animation-delay:.3s}
+.stage.scene-wrap{padding:0;gap:0;overflow:hidden;background:#0A1322}
+.scene{display:block;width:100%;height:auto}
+.scene-wrap .note{padding:10px 16px 14px;align-self:stretch;text-align:center;border-top:1px solid var(--line)}
+.sw-k,.door,.chipA,.chipB,.rip,.pinA,.pinB{transform-box:fill-box}
+.sw-k{animation:nopKnobBig .6s .3s cubic-bezier(.5,0,.2,1.3) both}
+.sw-red{animation:nopIn .3s .6s both}
+.sw-off{opacity:0;animation:nopSk .2s .55s both}
+.sw-on{animation:nopIn .3s .7s both}
+.cable{stroke-dasharray:1;stroke-dashoffset:0;animation:nopDraw .7s .8s ease-in both}
+.lamp{animation:nopFlick 1s 1.25s both}
+.liteA{animation:nopFlick 1.1s 1.45s both}
+.liteB{animation:nopFlick 1.1s 1.7s both}
+.liteB2{animation:nopIn .5s 2.05s both}
+.signA{animation:nopFlick 1.2s 1.55s both}
+.signB{animation:nopFlick 1.2s 1.8s both}
+.door{transform-origin:top;transform:scaleY(.12);animation:nopDoor .8s 1.7s ease-in-out both}
+.pinA,.pinB{animation:nopDrop 1s 2.3s cubic-bezier(.3,0,.4,1) both}
+.pinB{animation-delay:2.55s}
+.chipA,.chipB{transform-origin:bottom center;animation:nopPop .45s 3.1s both}
+.chipB{animation-delay:3.3s}
+.rip{transform-origin:center;opacity:0;animation:nopRipple 2.4s 3s ease-out infinite}
+.rip.b{animation-delay:3.3s}
+.tw circle{animation:nopTwinkle 3s ease-in-out infinite}
+.tw circle:nth-child(2n){animation-delay:1.1s}.tw circle:nth-child(3n){animation-delay:2s}
+.js .scene-wrap:not(.go) .scene *{animation-play-state:paused}
+/* live profile */
+.live{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:56px;align-items:center}
+@media(max-width:820px){.live{grid-template-columns:minmax(0,1fr);gap:36px}}
+.cl{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.cl li{display:flex;align-items:center;gap:12px;padding:8px 0;color:var(--mute);border-bottom:1px solid #1A2638}
+.ck{flex:none;width:26px;height:26px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;position:relative}
+.ck svg{width:14px;height:14px;fill:none;stroke:#12070A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.replay{margin-top:22px}
+.phone{width:290px;max-width:100%;margin:0 auto;background:#111A26;border-radius:40px;padding:10px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px #2A3B57}
+.pscreen{background:#fff;border-radius:31px;overflow:hidden;color:#111827;height:560px;display:flex;flex-direction:column}
+.psearch{margin:14px 12px 0;display:flex;align-items:center;gap:8px;background:#F1F3F4;border-radius:999px;padding:9px 14px;font-size:13px;color:#3C4043}
+.psearch svg{width:15px;height:15px;fill:none;stroke:#5F6368;stroke-width:2.4;flex:none}
+.pmap{height:150px;margin-top:10px;position:relative}
+.pmap>svg{display:block;width:100%;height:100%}
+.psheet{flex:1;border-radius:18px 18px 0 0;margin-top:-16px;background:#fff;position:relative;box-shadow:0 -6px 16px rgba(0,0,0,.08);padding:10px 14px 14px;display:flex;flex-direction:column;gap:9px}
+.psheet::before{content:"";align-self:center;width:36px;height:4px;border-radius:9px;background:#DADCE0}
+.slot{position:relative}
+.sk{position:absolute;inset:0;border-radius:7px;background:#E8EAED;opacity:0}
+.pph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:44px 44px;gap:4px}
+.pph>*{border-radius:6px;overflow:hidden}
+.pph>:first-child{grid-row:span 2}
+.pnm{display:flex;align-items:center;gap:8px;font:700 16px/1.2 Sora,sans-serif}
+.pcat{font-size:12px;color:#5F6368}
+.popen{font-size:12px;color:#5F6368}.popen b{color:#188038;font-weight:600}
+.pacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.pacts span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:600;color:#1A73E8}
+.pacts i{width:30px;height:30px;border-radius:50%;background:#E8F0FE;display:flex;align-items:center;justify-content:center}
+.pacts svg{width:15px;height:15px;fill:none;stroke:#1A73E8;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pdesc{font-size:11.5px;line-height:1.4;color:#3C4043}
+.ppost{display:flex;gap:8px;align-items:center;border:1px solid #E8EAED;border-radius:10px;padding:7px;font-size:11px;line-height:1.3;color:#3C4043}
+.ppost b{display:block;color:#111827;font-size:11.5px}
+.ppost .th{flex:none;width:42px;height:42px;border-radius:7px;overflow:hidden}
+.mpin{transform-box:fill-box;transform-origin:bottom center}
+.play .fi{animation:nopUp .5s var(--d) both}
+.play .sk{animation:nopSk .45s var(--d) both}
+.play .ck{animation:nopPop .4s var(--d) both}
+.play .cl li{animation:nopColor .4s var(--d) both}
+@keyframes nopColor{from{color:#5D6B82}}
+.play .mpin{animation:nopDrop .9s .1s both}
+.js #live:not(.play) .fi{opacity:0}
+.js #live:not(.play) .sk{opacity:1}
+.js #live:not(.play) .ck{background:transparent;box-shadow:inset 0 0 0 2px #3A4A63}
+.js #live:not(.play) .ck svg{opacity:0}
+.js #live:not(.play) .mpin{opacity:0}
+/* sample thumbnails */
+.thumb{border-radius:12px;overflow:hidden;background:#0B1424;border:1px solid var(--line);margin-bottom:6px}
+.thumb svg{display:block;width:100%;height:auto}
+.wave{animation:nopWave 1.8s ease-in-out infinite}
+.wave.w2{animation-delay:.2s}.wave.w3{animation-delay:.4s}
+/* scroll reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rd,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -233,11 +331,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <nav aria-label="Main">
   <a class="brand" href="#top" aria-label="Now Open Pro">
     <svg width="58" height="30" viewBox="0 0 140 72" class="glow" aria-hidden="true">
-      <rect x="4" y="4" width="132" height="64" rx="32" fill="#FF4D5E"/>
-      <text x="22" y="44" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text>
-      <circle cx="100" cy="36" r="26" fill="#F7F5F0"/>
+      <rect x="4" y="4" width="132" height="64" rx="32" fill="#3A4659"/>
+      <g class="hl-on"><rect x="4" y="4" width="132" height="64" rx="32" fill="#FF4D5E"/>
+      <text x="22" y="44" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text></g>
+      <g class="hl-k"><circle cx="100" cy="36" r="26" fill="#F7F5F0"/>
       <path d="M100 22a11 11 0 0 1 11 11c0 8-11 19-11 19s-11-11-11-19a11 11 0 0 1 11-11z" fill="#FF4D5E"/>
-      <circle cx="100" cy="33" r="4" fill="#F7F5F0"/>
+      <circle cx="100" cy="33" r="4" fill="#F7F5F0"/></g>
     </svg>
     <span>Now Open <b>Pro</b></span>
   </a>
@@ -272,30 +371,145 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <span class="en">Clear one-time prices</span><span class="es">Precios claros, sin sorpresas</span>
     </div>
   </div>
-  <div class="stage">
-    <svg width="330" height="90" viewBox="0 0 330 90" role="img" aria-label="Switch going from OFF to ON" style="max-width:100%;height:auto">
-      <rect x="4" y="13" width="132" height="64" rx="32" fill="none" stroke="#5A6478" stroke-width="4"/>
-      <circle cx="40" cy="45" r="24" fill="#5A6478"/>
-      <text x="74" y="52" font-family="Sora, sans-serif" font-weight="700" font-size="18" fill="#7D8596">OFF</text>
-      <path d="M146 45h32M168 35l10 10-10 10" fill="none" stroke="#F7F5F0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <g transform="translate(188 9)" class="glow">
-        <rect x="4" y="4" width="132" height="64" rx="32" fill="#FF4D5E"/>
-        <text x="22" y="44" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text>
-        <circle cx="100" cy="36" r="26" fill="#F7F5F0"/>
-        <path d="M100 22a11 11 0 0 1 11 11c0 8-11 19-11 19s-11-11-11-19a11 11 0 0 1 11-11z" fill="#FF4D5E"/>
-        <circle cx="100" cy="33" r="4" fill="#F7F5F0"/>
+  <div class="stage scene-wrap">
+    <svg class="scene" viewBox="0 0 600 430" role="img" aria-label="Illustration: a switch turns ON, two local shops light up and a map pin drops on each one">
+      <defs>
+        <linearGradient id="scSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1322"/><stop offset=".55" stop-color="#15233B"/><stop offset="1" stop-color="#2C2948"/></linearGradient>
+        <linearGradient id="scWarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7B0"/><stop offset="1" stop-color="#F2A953"/></linearGradient>
+        <linearGradient id="scSpill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD58A" stop-opacity=".45"/><stop offset="1" stop-color="#FFD58A" stop-opacity="0"/></linearGradient>
+        <radialGradient id="scHalo"><stop offset="0" stop-color="#FFE3A3" stop-opacity=".55"/><stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/></radialGradient>
+        <filter id="scNeon" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <path id="scPin" d="M0-54a20 20 0 0 1 20 20c0 15-20 34-20 34s-20-19-20-34a20 20 0 0 1 20-20z"/>
+      </defs>
+      <rect width="600" height="430" fill="url(#scSky)"/>
+      <g class="tw" fill="#F7F5F0"><circle cx="40" cy="40" r="1.4"/><circle cx="110" cy="96" r="1"/><circle cx="190" cy="30" r="1.2"/><circle cx="420" cy="24" r="1"/><circle cx="520" cy="110" r="1.4"/><circle cx="570" cy="36" r="1.1"/><circle cx="60" cy="140" r="1"/><circle cx="590" cy="150" r="1"/></g>
+      <g fill="#14223A"><rect x="0" y="236" width="44" height="130"/><rect x="18" y="214" width="30" height="40"/><rect x="262" y="226" width="40" height="140"/><rect x="560" y="210" width="40" height="160"/><rect x="574" y="190" width="18" height="30"/></g>
+      <!-- master switch -->
+      <g transform="translate(230 20)">
+        <rect x="0" y="0" width="140" height="70" rx="35" fill="#3A4659"/>
+        <g class="sw-red" filter="url(#scNeon)"><rect x="0" y="0" width="140" height="70" rx="35" fill="#FF4D5E"/></g>
+        <text class="sw-on" x="20" y="43" font-family="Sora, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0">ON</text>
+        <text class="sw-off" x="76" y="43" font-family="Sora, sans-serif" font-weight="800" font-size="18" fill="#8E99AB">OFF</text>
+        <g class="sw-k"><circle cx="105" cy="35" r="27" fill="#F7F5F0"/><g transform="translate(105 54) scale(.56)"><use href="#scPin" fill="#FF4D5E"/><circle cx="0" cy="-34" r="7" fill="#F7F5F0"/></g></g>
       </g>
+      <path class="cable" pathLength="1" d="M230 55H40V176M370 55H560V160" fill="none" stroke="#FF4D5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+      <!-- ground -->
+      <rect y="366" width="600" height="18" fill="#2A3346"/>
+      <rect y="384" width="600" height="46" fill="#161D2B"/>
+      <path d="M0 408h600" stroke="#5A6478" stroke-width="3" stroke-dasharray="28 22"/>
+      <!-- street lamp -->
+      <g><rect x="281" y="250" width="4" height="116" fill="#3A4659"/><path d="M283 252h14" stroke="#3A4659" stroke-width="4"/><rect x="292" y="252" width="12" height="6" rx="2" fill="#3A4659"/></g>
+      <g class="lamp"><circle cx="298" cy="262" r="42" fill="url(#scHalo)"/><rect x="293" y="257" width="10" height="4" rx="2" fill="#FFE7B0"/><path d="M276 366l14-104h16l14 104z" fill="#FFE3A3" opacity=".08"/></g>
+      <!-- taqueria -->
+      <g>
+        <rect x="40" y="176" width="226" height="190" fill="#7A4A3A"/>
+        <rect x="34" y="170" width="238" height="12" fill="#5C3529"/>
+        <rect x="64" y="190" width="178" height="38" rx="5" fill="#2A1813"/>
+        <text x="153" y="216" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="19" letter-spacing="2" fill="#4E3027">TAQUERÍA</text>
+        <rect x="56" y="268" width="114" height="80" fill="#1B2233"/>
+        <rect x="186" y="270" width="58" height="96" fill="#3A2620"/><rect x="194" y="280" width="42" height="40" fill="#1B2233"/>
+      </g>
+      <g class="liteA">
+        <rect x="56" y="268" width="114" height="80" fill="url(#scWarm)"/>
+        <g fill="#7A4A3A" opacity=".55"><rect x="56" y="326" width="114" height="22"/><circle cx="88" cy="318" r="8"/><rect x="80" y="326" width="16" height="10"/><circle cx="132" cy="316" r="8"/><rect x="124" y="324" width="16" height="12"/></g>
+        <rect x="194" y="280" width="42" height="40" fill="url(#scWarm)"/>
+        <path d="M44 366l12-18h114l14 18z" fill="url(#scSpill)"/>
+      </g>
+      <path d="M50 262h166l-10-20H60z" fill="#B4473A"/>
+      <g fill="#F7F5F0" opacity=".9"><path d="M74 242h14l4 20H78zM102 242h14l2 20h-14zM130 242h14l1 20h-14zM158 242h14l-1 20h-14zM186 242h14l-3 20h-14z"/></g>
+      <g class="signA" filter="url(#scNeon)">
+        <text x="153" y="216" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="19" letter-spacing="2" fill="#FFD27A">TAQUERÍA</text>
+        <g fill="none" stroke="#FF4D5E" stroke-width="2"><rect x="200" y="290" width="30" height="16" rx="4"/></g>
+        <text class="en" x="215" y="302" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="8" fill="#FF6B79">OPEN</text>
+        <text class="es" x="215" y="302" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="6" fill="#FF6B79">ABIERTO</text>
+      </g>
+      <!-- auto shop -->
+      <g>
+        <rect x="318" y="166" width="242" height="200" fill="#5E6878"/>
+        <rect x="312" y="160" width="254" height="12" fill="#465060"/>
+        <rect x="360" y="178" width="158" height="34" rx="5" fill="#16392A"/>
+        <text x="439" y="201" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="16" letter-spacing="2" fill="#3E5A4C">LOS PINOS</text>
+        <rect x="330" y="226" width="128" height="140" fill="#141A26"/>
+        <rect x="472" y="236" width="74" height="60" fill="#1B2233"/>
+        <rect x="484" y="306" width="46" height="60" fill="#3A4252"/>
+      </g>
+      <g class="liteB">
+        <rect x="330" y="226" width="128" height="140" fill="url(#scWarm)"/>
+        <g fill="#2E3B36"><rect x="346" y="340" width="96" height="6" rx="2"/><rect x="358" y="292" width="6" height="48"/><rect x="424" y="292" width="6" height="48"/></g>
+        <path d="M350 324c4-14 16-20 30-22l24-1c14 0 25 8 31 22l5 3v12H350v-10z" fill="#3B6FA8"/>
+        <path d="M378 307l26-1c9 0 15 6 19 13h-56c2-7 6-11 11-12z" fill="#CFE7F2"/>
+        <path d="M318 366l12-6h128l14 6z" fill="url(#scSpill)"/>
+      </g>
+      <g class="liteB2"><rect x="472" y="236" width="74" height="60" fill="url(#scWarm)" opacity=".9"/><rect x="490" y="316" width="34" height="22" fill="url(#scWarm)" opacity=".8"/></g>
+      <g class="door"><rect x="330" y="226" width="128" height="140" fill="#9AA3AF"/><g stroke="#7D8794" stroke-width="3"><path d="M330 244h128M330 262h128M330 280h128M330 298h128M330 316h128M330 334h128M330 352h128"/></g></g>
+      <rect x="322" y="220" width="144" height="8" fill="#1F5130"/>
+      <g class="signB" filter="url(#scNeon)">
+        <text x="439" y="201" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="16" letter-spacing="2" fill="#F7F5F0">LOS PINOS</text>
+        <rect x="490" y="246" width="40" height="18" rx="4" fill="none" stroke="#FF4D5E" stroke-width="2"/>
+        <text class="en" x="510" y="259" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="10" fill="#FF6B79">OPEN</text>
+        <text class="es" x="510" y="258" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="7.5" fill="#FF6B79">ABIERTO</text>
+      </g>
+      <!-- pins -->
+      <ellipse class="rip" cx="153" cy="168" rx="26" ry="7" fill="none" stroke="#FF4D5E" stroke-width="2.5"/>
+      <ellipse class="rip b" cx="439" cy="158" rx="26" ry="7" fill="none" stroke="#FF4D5E" stroke-width="2.5"/>
+      <g class="pinA"><g transform="translate(153 168)"><use href="#scPin" fill="#FF4D5E" filter="url(#scNeon)"/><circle cx="0" cy="-34" r="7.5" fill="#F7F5F0"/></g></g>
+      <g class="pinB"><g transform="translate(439 158)"><use href="#scPin" fill="#FF4D5E" filter="url(#scNeon)"/><circle cx="0" cy="-34" r="7.5" fill="#F7F5F0"/></g></g>
+      <!-- chips -->
+      <g class="chipA"><rect x="93" y="76" width="120" height="30" rx="15" fill="#F7F5F0"/><circle cx="110" cy="91" r="5" fill="#1E9E57"/><text class="en" x="121" y="96" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#0F1B2D">Open now</text><text class="es" x="121" y="96" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#0F1B2D">Abierto ya</text></g>
+      <g class="chipB"><rect x="379" y="66" width="120" height="30" rx="15" fill="#F7F5F0"/><g transform="translate(402 81)"><path d="M0-8L8 0 0 8-8 0z" fill="#1A73E8"/><path d="M-3 3v-3h5M1-2.5L3 0 1 2.5" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><text class="en" x="414" y="86" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#0F1B2D">Directions</text><text class="es" x="414" y="86" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#0F1B2D">Cómo llegar</text></g>
     </svg>
-    <div class="gcard" aria-label="Example of a complete Google profile">
-      <div class="ph"><div style="grid-row:span 2"><svg class="tile" viewBox="230 180 360 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#lpScene"/></svg></div><div style=""><svg class="tile" viewBox="270 270 120 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#lpScene"/></svg></div><div style=""><svg class="tile" viewBox="0 200 260 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#lpScene"/></svg></div><div style=""><svg class="tile" viewBox="510 330 180 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#lpScene"/></svg></div><div style=""><svg class="tile" viewBox="300 180 220 60" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#lpScene"/></svg></div></div>
-      <div class="gname"><svg width="34" height="34" aria-hidden="true"><use href="#lpLogo"/></svg><div class="nm">Los Pinos Auto Repair</div></div>
-      <div style="font-size:14px;color:#4B5563"><span class="en">Auto repair shop · Se habla español</span><span class="es">Taller mecánico · We speak English</span></div>
-      <div class="open"><span class="en">Open now · Closes 6 PM</span><span class="es">Abierto · Cierra a las 6 PM</span></div>
-      <div class="acts"><span class="en">Call</span><span class="es">Llamar</span><span class="en">Directions</span><span class="es">Cómo llegar</span><span class="en">Website</span><span class="es">Sitio web</span><span class="en">Share</span><span class="es">Compartir</span></div>
-    </div>
-    <div class="note"><span class="en">Example business, for illustration</span><span class="es">Negocio de ejemplo, solo ilustrativo</span></div>
+    <div class="note"><span class="en">Example businesses, for illustration</span><span class="es">Negocios de ejemplo, solo ilustrativos</span></div>
   </div>
 </div>
+
+<section id="live">
+<div class="wrap live">
+  <div>
+    <h2><span class="en">Watch a Google profile come to life</span><span class="es">Mira cómo cobra vida una ficha de Google</span></h2>
+    <p class="lead" style="margin-top:12px"><span class="en">When someone nearby searches for what you do, this is what they see. We fill in every piece, in English and Spanish.</span><span class="es">Cuando alguien cerca busca lo que haces, esto es lo que ve. Llenamos cada parte, en inglés y español.</span></p>
+    <ul class="cl">
+      <li style="--d:.5s"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="en">Map pin in the right spot</span><span class="es">El pin en el lugar correcto</span></li>
+      <li style="--d:.9s"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="en">Real photos of the business</span><span class="es">Fotos reales del negocio</span></li>
+      <li style="--d:1.3s"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="en">Name, logo and category</span><span class="es">Nombre, logo y categoría</span></li>
+      <li style="--d:1.7s"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="en">Hours, so they know you're open</span><span class="es">Horario, para que sepan que estás abierto</span></li>
+      <li style="--d:2.1s"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="en">Call, directions and website buttons</span><span class="es">Botones de llamar, cómo llegar y sitio web</span></li>
+      <li style="--d:2.5s"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="en">Bilingual description and posts</span><span class="es">Descripción y publicaciones bilingües</span></li>
+    </ul>
+    <button type="button" class="btn ghost replay" id="replay"><span class="en">↻ Play again</span><span class="es">↻ Ver de nuevo</span></button>
+  </div>
+  <div>
+  <div class="phone" role="img" aria-label="Phone showing an example Google profile being completed">
+    <div class="pscreen" aria-hidden="true">
+      <div class="psearch"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span class="en">auto repair near me</span><span class="es">taller mecánico cerca</span></div>
+      <div class="pmap">
+        <svg viewBox="0 0 290 150" preserveAspectRatio="xMidYMid slice">
+          <rect width="290" height="150" fill="#E9EEF2"/>
+          <path d="M0 40C60 50 90 20 160 34S260 60 290 50" stroke="#fff" stroke-width="10" fill="none"/>
+          <path d="M70 0L110 150M200 0L180 150M0 110h290" stroke="#fff" stroke-width="8" fill="none"/>
+          <path d="M0 110h290" stroke="#FCE8B2" stroke-width="5" fill="none"/>
+          <rect x="12" y="58" width="44" height="36" rx="4" fill="#D7E7D3"/><rect x="214" y="68" width="60" height="30" rx="4" fill="#D7E7D3"/>
+                    <g class="mpin"><g transform="translate(145 96)"><path d="M0-40a15 15 0 0 1 15 15c0 11-15 25-15 25s-15-14-15-25a15 15 0 0 1 15-15z" fill="#EA4335"/><circle cx="0" cy="-25" r="5.5" fill="#B31412"/></g></g>
+        </svg>
+      </div>
+      <div class="psheet">
+        <div class="slot" style="--d:.9s"><div class="sk"></div><div class="fi pph"><svg class="tile" viewBox="230 180 360 230" preserveAspectRatio="xMidYMid slice"><use href="#lpScene"/></svg><svg class="tile" viewBox="270 270 120 100" preserveAspectRatio="xMidYMid slice"><use href="#lpScene"/></svg><svg class="tile" viewBox="510 330 180 100" preserveAspectRatio="xMidYMid slice"><use href="#lpScene"/></svg></div></div>
+        <div class="slot" style="--d:1.3s"><div class="sk"></div><div class="fi"><div class="pnm"><svg width="26" height="26"><use href="#lpLogo"/></svg>Los Pinos Auto Repair</div><div class="pcat"><span class="en">Auto repair shop · Se habla español</span><span class="es">Taller mecánico · We speak English</span></div></div></div>
+        <div class="slot" style="--d:1.7s"><div class="sk"></div><div class="fi popen"><b><span class="en">Open</span><span class="es">Abierto</span></b> · <span class="en">Closes 6 PM · Mon–Sat</span><span class="es">Cierra 6 PM · Lun–Sáb</span></div></div>
+        <div class="slot" style="--d:2.1s"><div class="sk"></div><div class="fi pacts">
+          <span><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span class="en">Call</span><span class="es">Llamar</span></span>
+          <span><i><svg viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 13v-2h5M12 8.5L14.5 11 12 13.5"/></svg></i><span class="en">Directions</span><span class="es">Llegar</span></span>
+          <span><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></i><span class="en">Website</span><span class="es">Sitio</span></span>
+          <span><i><svg viewBox="0 0 24 24"><path d="M12 4v11M8 8l4-4 4 4M5 14v5h14v-5"/></svg></i><span class="en">Share</span><span class="es">Compartir</span></span>
+        </div></div>
+        <div class="slot" style="--d:2.5s"><div class="sk"></div><div class="fi pdesc"><span class="en">Family-owned shop. Brakes, tires and oil changes. We explain before we fix.</span><span class="es">Taller familiar. Frenos, llantas y cambio de aceite. Te explicamos antes de arreglar.</span></div></div>
+        <div class="slot" style="--d:2.9s"><div class="sk"></div><div class="fi ppost"><div class="th"><svg class="tile" viewBox="500 330 200 110" preserveAspectRatio="xMidYMid slice"><use href="#lpScene"/></svg></div><div><b><span class="en">New post</span><span class="es">Publicación nueva</span></b><span class="en">Free brake check this week.</span><span class="es">Revisión de frenos gratis esta semana.</span></div></div></div>
+      </div>
+    </div>
+  </div>
+  <p class="note" style="text-align:center;margin-top:14px"><span class="en">Example business, for illustration</span><span class="es">Negocio de ejemplo, solo ilustrativo</span></p>
+  </div>
+</div>
+</section>
 
 <section id="work" class="band">
 <div class="wrap">
@@ -449,11 +663,55 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <p class="lead" style="margin-top:12px"><span class="en">Made for example businesses, so you can see exactly what you get.</span><span class="es">Hechas para negocios de ejemplo, para que veas exactamente lo que recibes.</span></p>
   <div class="samples">
     <a class="sample" href="muestras/calendario.html">
+      <div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 190">
+        <rect width="400" height="190" fill="#0B1424"/>
+        <text x="24" y="34" font-family="JetBrains Mono, monospace" font-size="12" fill="#8695AD">POSTS · PUBLICACIONES</text>
+        <g font-family="JetBrains Mono, monospace" font-size="9" fill="#5D6B82"><text x="30" y="56">M</text><text x="82" y="56">T</text><text x="134" y="56">W</text><text x="186" y="56">T</text><text x="238" y="56">F</text><text x="290" y="56">S</text><text x="342" y="56">S</text></g>
+        <g fill="#16233A"><rect x="24" y="64" width="46" height="34" rx="6"/><rect x="76" y="64" width="46" height="34" rx="6"/><rect x="128" y="64" width="46" height="34" rx="6"/><rect x="180" y="64" width="46" height="34" rx="6"/><rect x="232" y="64" width="46" height="34" rx="6"/><rect x="284" y="64" width="46" height="34" rx="6"/><rect x="336" y="64" width="46" height="34" rx="6"/>
+        <rect x="24" y="104" width="46" height="34" rx="6"/><rect x="76" y="104" width="46" height="34" rx="6"/><rect x="128" y="104" width="46" height="34" rx="6"/><rect x="180" y="104" width="46" height="34" rx="6"/><rect x="232" y="104" width="46" height="34" rx="6"/><rect x="284" y="104" width="46" height="34" rx="6"/><rect x="336" y="104" width="46" height="34" rx="6"/>
+        <rect x="24" y="144" width="46" height="34" rx="6"/><rect x="76" y="144" width="46" height="34" rx="6"/><rect x="128" y="144" width="46" height="34" rx="6"/><rect x="180" y="144" width="46" height="34" rx="6"/><rect x="232" y="144" width="46" height="34" rx="6"/><rect x="284" y="144" width="46" height="34" rx="6"/><rect x="336" y="144" width="46" height="34" rx="6"/></g>
+        <g><rect x="76" y="64" width="46" height="34" rx="6" fill="#FF4D5E"/><rect x="83" y="72" width="22" height="4" rx="2" fill="#F7F5F0"/><rect x="83" y="80" width="30" height="3" rx="1.5" fill="#FFD0D5"/><rect x="83" y="86" width="18" height="3" rx="1.5" fill="#FFD0D5"/>
+        <rect x="232" y="64" width="46" height="34" rx="6" fill="#F7F5F0"/><rect x="239" y="72" width="22" height="4" rx="2" fill="#0F1B2D"/><rect x="239" y="80" width="30" height="3" rx="1.5" fill="#8695AD"/><rect x="239" y="86" width="18" height="3" rx="1.5" fill="#8695AD"/>
+        <rect x="128" y="104" width="46" height="34" rx="6" fill="#F7F5F0"/><rect x="135" y="112" width="22" height="4" rx="2" fill="#0F1B2D"/><rect x="135" y="120" width="30" height="3" rx="1.5" fill="#8695AD"/><rect x="135" y="126" width="18" height="3" rx="1.5" fill="#8695AD"/>
+        <rect x="284" y="104" width="46" height="34" rx="6" fill="#FF4D5E"/><rect x="291" y="112" width="22" height="4" rx="2" fill="#F7F5F0"/><rect x="291" y="120" width="30" height="3" rx="1.5" fill="#FFD0D5"/><rect x="291" y="126" width="18" height="3" rx="1.5" fill="#FFD0D5"/>
+        <rect x="76" y="144" width="46" height="34" rx="6" fill="#F7F5F0"/><rect x="83" y="152" width="22" height="4" rx="2" fill="#0F1B2D"/><rect x="83" y="160" width="30" height="3" rx="1.5" fill="#8695AD"/><rect x="83" y="166" width="18" height="3" rx="1.5" fill="#8695AD"/>
+        <rect x="232" y="144" width="46" height="34" rx="6" fill="#FF4D5E"/><rect x="239" y="152" width="22" height="4" rx="2" fill="#F7F5F0"/><rect x="239" y="160" width="30" height="3" rx="1.5" fill="#FFD0D5"/><rect x="239" y="166" width="18" height="3" rx="1.5" fill="#FFD0D5"/></g>
+        <g font-family="JetBrains Mono, monospace" font-size="9" font-weight="500"><text x="356" y="34" fill="#FF4D5E">EN</text><text x="374" y="34" fill="#8695AD">ES</text></g>
+      </svg></div>
       <h3><span class="en">Monthly post calendar</span><span class="es">Calendario mensual de publicaciones</span></h3>
       <p><span class="en">A month of bilingual Google posts and review-reply templates for an auto shop and a taquería.</span><span class="es">Un mes de publicaciones bilingües y plantillas de respuesta a reseñas para un taller y una taquería.</span></p>
       <span class="go"><span class="en">Open sample →</span><span class="es">Ver muestra →</span></span>
     </a>
     <a class="sample" href="muestras/impresos.html">
+      <div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 190">
+        <rect width="400" height="190" fill="#0B1424"/>
+        <ellipse cx="200" cy="176" rx="190" ry="8" fill="#16233A"/>
+        <!-- stand -->
+        <g transform="translate(40 18)">
+          <path d="M8 152L22 0h76l14 152z" fill="#0F1B2D" stroke="#2A3B57" stroke-width="2"/>
+          <text x="60" y="22" text-anchor="middle" font-size="9" fill="#FFC24D" letter-spacing="1">★★★★★</text>
+          <rect x="44" y="30" width="32" height="5" rx="2.5" fill="#F7F5F0"/><rect x="38" y="40" width="44" height="4" rx="2" fill="#FF4D5E"/>
+          <rect x="35" y="54" width="50" height="50" rx="5" fill="#fff"/>
+          <g fill="#0F1B2D"><rect x="39" y="58" width="12" height="12"/><rect x="69" y="58" width="12" height="12"/><rect x="39" y="88" width="12" height="12"/><rect x="55" y="62" width="4" height="4"/><rect x="60" y="70" width="5" height="5"/><rect x="55" y="80" width="6" height="4"/><rect x="66" y="78" width="4" height="8"/><rect x="72" y="90" width="8" height="5"/><rect x="58" y="92" width="5" height="6"/></g>
+          <g fill="#fff"><rect x="42" y="61" width="6" height="6"/><rect x="72" y="61" width="6" height="6"/><rect x="42" y="91" width="6" height="6"/></g>
+          <g fill="none" stroke="#FF4D5E" stroke-width="2.4" stroke-linecap="round"><path class="wave" d="M52 120a10 10 0 0 1 0 14"/><path class="wave w2" d="M57 116a16 16 0 0 1 0 22"/><path class="wave w3" d="M62 112a22 22 0 0 1 0 30"/></g>
+        </g>
+        <!-- plaque -->
+        <g transform="translate(210 92)">
+          <circle r="62" fill="#0F1B2D" stroke="#FF4D5E" stroke-width="5"/>
+          <text y="-24" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="13" fill="#F7F5F0">TAP</text>
+          <text y="-9" text-anchor="middle" font-size="9" fill="#FFC24D" letter-spacing="1">★★★★★</text>
+          <rect x="-12" y="0" width="24" height="38" rx="5" fill="none" stroke="#F7F5F0" stroke-width="2.4"/>
+          <g fill="none" stroke="#FF4D5E" stroke-width="2.4" stroke-linecap="round"><path class="wave" d="M18 8a10 10 0 0 1 0 14"/><path class="wave w2" d="M24 3a17 17 0 0 1 0 24"/><path class="wave w3" d="M30-2a24 24 0 0 1 0 34"/></g>
+        </g>
+        <!-- card -->
+        <g transform="translate(290 104) rotate(-8)">
+          <rect width="92" height="56" rx="8" fill="#F7F5F0"/>
+          <rect x="8" y="9" width="40" height="5" rx="2.5" fill="#0F1B2D"/><rect x="8" y="18" width="30" height="4" rx="2" fill="#D12F44"/>
+          <rect x="62" y="22" width="22" height="22" rx="3" fill="#0F1B2D"/>
+          <g fill="none" stroke="#D12F44" stroke-width="2" stroke-linecap="round"><path class="wave" d="M12 34a7 7 0 0 1 0 10"/><path class="wave w2" d="M17 31a12 12 0 0 1 0 16"/></g>
+        </g>
+      </svg></div>
       <h3><span class="en">Review print kit</span><span class="es">Impresos para reseñas</span></h3>
       <p><span class="en">Countertop stand, round NFC plaque, NFC card and a "how it works" sheet.</span><span class="es">Exhibidor de mostrador, placa NFC redonda, tarjeta NFC y lámina "cómo funciona".</span></p>
       <span class="go"><span class="en">Open sample →</span><span class="es">Ver muestra →</span></span>
@@ -564,6 +822,32 @@ $('t-web').addEventListener('click', () => { tab = 'web'; draw(); });
 $('v-on').addEventListener('click', () => { on = true; draw(); });
 $('v-off').addEventListener('click', () => { on = false; draw(); });
 draw();
+
+// motion: live profile + scroll reveal
+const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const live = $('live');
+const play = () => { live.classList.remove('play'); void live.offsetWidth; live.classList.add('play'); };
+$('replay').addEventListener('click', play);
+const scn = document.querySelector('.scene-wrap');
+if (reduce || !('IntersectionObserver' in window)) {
+  live.classList.add('play');
+  scn.classList.add('go');
+} else {
+  const so = new IntersectionObserver((es) => { es.forEach((e) => { if (e.isIntersecting) { scn.classList.add('go'); so.disconnect(); } }); }, { threshold: .7 });
+  so.observe(scn);
+  const lo = new IntersectionObserver((es) => { es.forEach((e) => { if (e.isIntersecting) { play(); lo.disconnect(); } }); }, { threshold: .35 });
+  lo.observe(live);
+  const sel = 'section h2, section .lead, .cl, .step, .plan, .addon, .sample, .rule, .ba, .cmp, .faq > div, .contact, .phone';
+  const items = [...document.querySelectorAll(sel)].filter((el) => el.getBoundingClientRect().top > innerHeight);
+  const ro = new IntersectionObserver((es) => { es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+  items.forEach((el) => {
+    const sib = el.parentElement ? [...el.parentElement.children].filter((c) => c.matches(sel)) : [];
+    const i = sib.indexOf(el);
+    if (i > 0 && sib.length > 2) el.style.setProperty('--rd', Math.min(i, 5) * 0.08 + 's');
+    el.classList.add('rv');
+    ro.observe(el);
+  });
+}
 
 const T = { en: { need: 'Please add your business name and city.', sent: 'Your email app should open with the message ready. If it does not, write to gerald@nowopenpro.com.', copied: 'Email copied.', nocopy: 'Copy failed. The address is gerald@nowopenpro.com.' },
             es: { need: 'Escribe el nombre de tu negocio y tu ciudad.', sent: 'Tu app de correo debería abrirse con el mensaje listo. Si no, escribe a gerald@nowopenpro.com.', copied: 'Correo copiado.', nocopy: 'No se pudo copiar. El correo es gerald@nowopenpro.com.' } };
